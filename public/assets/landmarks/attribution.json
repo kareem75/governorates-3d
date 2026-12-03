@@ -1,0 +1,891 @@
+{
+  "alex-bibliotheca": {
+    "file": "/assets/landmarks/alex-bibliotheca.jpg",
+    "title": "Bibliotiqa Alexandria 9 edited.jpg",
+    "artist": "Original:  Mono Abo-Abda\nDerivative work:  Radomianin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bibliotiqa_Alexandria_9_edited.jpg"
+  },
+  "alex-montaza": {
+    "file": "/assets/landmarks/alex-montaza.jpg",
+    "title": "Montaza Palace, Alexandria, Egypt - Murat Özsoy 2018.jpg",
+    "artist": "Murat Özsoy 1958",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Montaza_Palace,_Alexandria,_Egypt_-_Murat_%C3%96zsoy_2018.jpg"
+  },
+  "alex-pompey": {
+    "file": "/assets/landmarks/alex-pompey.jpg",
+    "title": "Pompey's Pillar (column).jpg",
+    "artist": "Semsema rody",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pompey%27s_Pillar_(column).jpg"
+  },
+  "alex-qaitbay": {
+    "file": "/assets/landmarks/alex-qaitbay.jpg",
+    "title": "القلعة اسكندرية.jpg",
+    "artist": "Summering2018",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg"
+  },
+  "cairo-citadel": {
+    "file": "/assets/landmarks/cairo-citadel.jpg",
+    "title": "Mosque of Muhammad Ali, Selah-Al-Din (Saladin) Citadel, Cairo (9808277273).jpg",
+    "artist": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosque_of_Muhammad_Ali,_Selah-Al-Din_(Saladin)_Citadel,_Cairo_(9808277273).jpg"
+  },
+  "cairo-khan": {
+    "file": "/assets/landmarks/cairo-khan.jpg",
+    "title": "Bazaar-of-Khan-el-Khalili-Cairo.png",
+    "artist": "Sosimoth",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bazaar-of-Khan-el-Khalili-Cairo.png"
+  },
+  "cairo-muizz": {
+    "file": "/assets/landmarks/cairo-muizz.jpg",
+    "title": "Egypt, Cairo, Muizz Market Street, Islamic Cairo.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egypt,_Cairo,_Muizz_Market_Street,_Islamic_Cairo.jpg"
+  },
+  "cairo-tower": {
+    "file": "/assets/landmarks/cairo-tower.jpg",
+    "title": "Cairo, Tower of Cairo, Egypt, Oct 2004.jpg",
+    "artist": "",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo,_Tower_of_Cairo,_Egypt,_Oct_2004.jpg"
+  },
+  "giza-gem": {
+    "file": "/assets/landmarks/giza-gem.jpg",
+    "title": "Grand Egyptian Museum 2025.jpg",
+    "artist": "Amr F.Nagy",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_2025.jpg"
+  },
+  "giza-pyramids": {
+    "file": "/assets/landmarks/giza-pyramids.jpg",
+    "title": "All pyramids of Giza panorama 2.jpg",
+    "artist": "kallerna",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:All_pyramids_of_Giza_panorama_2.jpg"
+  },
+  "giza-saqqara": {
+    "file": "/assets/landmarks/giza-saqqara.jpg",
+    "title": "Pyramid of Djoser 2010.jpg",
+    "artist": "Wknight94 talk",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg"
+  },
+  "giza-sphinx": {
+    "file": "/assets/landmarks/giza-sphinx.jpg",
+    "title": "Great Sphinx (أبو الهول).jpg",
+    "artist": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg"
+  },
+  "luxor-hatshepsut": {
+    "file": "/assets/landmarks/luxor-hatshepsut.jpg",
+    "title": "Templo funerario de Hatshepsut, Valle de las Reyes, Luxor, Egipto, 2022-04-03, DD 118.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_118.jpg"
+  },
+  "luxor-karnak": {
+    "file": "/assets/landmarks/luxor-karnak.jpg",
+    "title": "Columns at Hypostyle hall of Karnak Temple in Luxor Egypt.jpg",
+    "artist": "Tim Adams",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Columns_at_Hypostyle_hall_of_Karnak_Temple_in_Luxor_Egypt.jpg"
+  },
+  "luxor-temple": {
+    "file": "/assets/landmarks/luxor-temple.jpg",
+    "title": "Luxor Temple R04.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxor_Temple_R04.jpg"
+  },
+  "luxor-valley": {
+    "file": "/assets/landmarks/luxor-valley.jpg",
+    "title": "Thebes, Luxor, Egypt, Valley of the Kings from above.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Valley_of_the_Kings_from_above.jpg"
+  },
+  "matrouh-ageeba": {
+    "file": "/assets/landmarks/matrouh-ageeba.jpg",
+    "title": "Ageeba (The Wonder) Grotto, Marsa Matrouh, Egypt.jpg",
+    "artist": "Mia",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ageeba_(The_Wonder)_Grotto,_Marsa_Matrouh,_Egypt.jpg"
+  },
+  "matrouh-cleopatra": {
+    "file": "/assets/landmarks/matrouh-cleopatra.jpg",
+    "title": "The Bath of Cleopatra, Cleopatra Beach, Marsa Matrouh, Egypt.jpg",
+    "artist": "Mia",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Bath_of_Cleopatra,_Cleopatra_Beach,_Marsa_Matrouh,_Egypt.jpg"
+  },
+  "matrouh-shali": {
+    "file": "/assets/landmarks/matrouh-shali.jpg",
+    "title": "Shali Fortress002.jpg",
+    "artist": "ولاء",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shali_Fortress002.jpg"
+  },
+  "matrouh-siwa": {
+    "file": "/assets/landmarks/matrouh-siwa.jpg",
+    "title": "Siwa Oasis, Sahara Desert, Egypt.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis,_Sahara_Desert,_Egypt.jpg"
+  },
+  "sinai-dahab": {
+    "file": "/assets/landmarks/sinai-dahab.jpg",
+    "title": "Dahab - Egypt.jpg",
+    "artist": "Ngalal001",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dahab_-_Egypt.jpg"
+  },
+  "sinai-moses": {
+    "file": "/assets/landmarks/sinai-moses.jpg",
+    "title": "Mount Sinai BW 3.jpg",
+    "artist": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_3.jpg"
+  },
+  "sinai-rasmohammed": {
+    "file": "/assets/landmarks/sinai-rasmohammed.jpg",
+    "title": "Tortuga carey (Eretmochelys imbricata), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 56.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tortuga_carey_(Eretmochelys_imbricata),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-28,_DD_56.jpg"
+  },
+  "sinai-sharm": {
+    "file": "/assets/landmarks/sinai-sharm.jpg",
+    "title": "Naama Bay Beach R01.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Naama_Bay_Beach_R01.jpg"
+  },
+  "alex-qaitbay-2": {
+    "file": "/assets/landmarks/alex-qaitbay-2.jpg",
+    "title": "Citadel of Qaitbay 014.JPG",
+    "artist": "لا روسا",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_014.JPG"
+  },
+  "alex-qaitbay-3": {
+    "file": "/assets/landmarks/alex-qaitbay-3.jpg",
+    "title": "A view of Alexandria from the Citadel of Qaitbay.jpg",
+    "artist": "Slyronit",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Alexandria_from_the_Citadel_of_Qaitbay.jpg"
+  },
+  "alex-qaitbay-4": {
+    "file": "/assets/landmarks/alex-qaitbay-4.jpg",
+    "title": "Citadel of Qaitbay - Sea View.jpg",
+    "artist": "Osama Awny",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_-_Sea_View.jpg"
+  },
+  "alex-bibliotheca-2": {
+    "file": "/assets/landmarks/alex-bibliotheca-2.jpg",
+    "title": "Egypt, Alexandria, Bibliotheca Alexandrina 2.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egypt%2C_Alexandria%2C_Bibliotheca_Alexandrina_2.jpg"
+  },
+  "alex-bibliotheca-3": {
+    "file": "/assets/landmarks/alex-bibliotheca-3.jpg",
+    "title": "Bibliotheca Alexandrina GLAM EGY 03.jpg",
+    "artist": "Hassan Hamdy wahidy",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_03.jpg"
+  },
+  "alex-bibliotheca-4": {
+    "file": "/assets/landmarks/alex-bibliotheca-4.jpg",
+    "title": "Bibliotheca Alexandrina GLAM EGY 05.jpg",
+    "artist": "Hassan Hamdy wahidy",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg"
+  },
+  "alex-pompey-2": {
+    "file": "/assets/landmarks/alex-pompey-2.jpg",
+    "title": "Pompey's Pillar (Archaeological site in Alexandria 2017) , photo by Hatem moushir 9.jpg",
+    "artist": "Hatem Moushir",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pompey%27s_Pillar_%28Archaeological_site_in_Alexandria_2017%29_%2C_photo_by_Hatem_moushir_9.jpg"
+  },
+  "alex-pompey-3": {
+    "file": "/assets/landmarks/alex-pompey-3.jpg",
+    "title": "Pompey's Pillar (Archaeological site in Alexandria 2017) , photo by Hatem moushir 2.jpg",
+    "artist": "Hatem Moushir",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pompey%27s_Pillar_%28Archaeological_site_in_Alexandria_2017%29_%2C_photo_by_Hatem_moushir_2.jpg"
+  },
+  "alex-pompey-4": {
+    "file": "/assets/landmarks/alex-pompey-4.jpg",
+    "title": "Pompey's Pillar (Archaeological site in Alexandria in 2017) , photo by Hatem Moushir 39.jpg",
+    "artist": "Hatem Moushir",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pompey%27s_Pillar_%28Archaeological_site_in_Alexandria_in_2017%29_%2C_photo_by_Hatem_Moushir_39.jpg"
+  },
+  "alex-montaza-2": {
+    "file": "/assets/landmarks/alex-montaza-2.jpg",
+    "title": "Lighthouse beside the Montaza garden in Alexandria.jpg",
+    "artist": "علاء",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lighthouse_beside_the_Montaza_garden_in_Alexandria.jpg"
+  },
+  "alex-montaza-3": {
+    "file": "/assets/landmarks/alex-montaza-3.jpg",
+    "title": "MONTAZA GARDENS AND PARK, ALEXANDRIA, EGYPT.jpg",
+    "artist": "Jerrye &amp; Roy Klotz, MD",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MONTAZA_GARDENS_AND_PARK%2C_ALEXANDRIA%2C_EGYPT.jpg"
+  },
+  "alex-montaza-4": {
+    "file": "/assets/landmarks/alex-montaza-4.jpg",
+    "title": "Montaza Palace Gardens.png",
+    "artist": "The Eloquent Peasant",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Montaza_Palace_Gardens.png"
+  },
+  "cairo-khan-2": {
+    "file": "/assets/landmarks/cairo-khan-2.jpg",
+    "title": "El Cairo, Khan al-Khalili 1999 03.jpg",
+    "artist": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Cairo%2C_Khan_al-Khalili_1999_03.jpg"
+  },
+  "cairo-khan-3": {
+    "file": "/assets/landmarks/cairo-khan-3.jpg",
+    "title": "El Cairo, Khan al-Khalili 1999 02.jpg",
+    "artist": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Cairo%2C_Khan_al-Khalili_1999_02.jpg"
+  },
+  "cairo-khan-4": {
+    "file": "/assets/landmarks/cairo-khan-4.jpg",
+    "title": "Khan el-Khalili 2019.jpg",
+    "artist": "Mohammed Moussa",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Khan_el-Khalili_2019.jpg"
+  },
+  "cairo-citadel-2": {
+    "file": "/assets/landmarks/cairo-citadel-2.jpg",
+    "title": "Mosque of Muhammad Ali, Selah-Al-Din (Saladin) Citadel, Cairo (9797510186).jpg",
+    "artist": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosque_of_Muhammad_Ali%2C_Selah-Al-Din_%28Saladin%29_Citadel%2C_Cairo_%289797510186%29.jpg"
+  },
+  "cairo-citadel-3": {
+    "file": "/assets/landmarks/cairo-citadel-3.jpg",
+    "title": "Mosque of Muhammad Ali, Selah-Al-Din (Saladin) Citadel, Cairo (9808214484).jpg",
+    "artist": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosque_of_Muhammad_Ali%2C_Selah-Al-Din_%28Saladin%29_Citadel%2C_Cairo_%289808214484%29.jpg"
+  },
+  "cairo-citadel-4": {
+    "file": "/assets/landmarks/cairo-citadel-4.jpg",
+    "title": "Mosque of Muhammad Ali, Selah-Al-Din (Saladin) Citadel, Cairo (9808231406).jpg",
+    "artist": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosque_of_Muhammad_Ali%2C_Selah-Al-Din_%28Saladin%29_Citadel%2C_Cairo_%289808231406%29.jpg"
+  },
+  "cairo-muizz-2": {
+    "file": "/assets/landmarks/cairo-muizz-2.jpg",
+    "title": "Al Qasby Alley at the corner with Muizz Street 02.jpg",
+    "artist": "Marsupium",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Qasby_Alley_at_the_corner_with_Muizz_Street_02.jpg"
+  },
+  "cairo-muizz-3": {
+    "file": "/assets/landmarks/cairo-muizz-3.jpg",
+    "title": "Muizz Street between Al Mousky Street and Qalawun complex 06.jpg",
+    "artist": "Marsupium",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Muizz_Street_between_Al_Mousky_Street_and_Qalawun_complex_06.jpg"
+  },
+  "cairo-muizz-4": {
+    "file": "/assets/landmarks/cairo-muizz-4.jpg",
+    "title": "Al Qasby Alley at the corner with Muizz Street 01.jpg",
+    "artist": "Marsupium",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Qasby_Alley_at_the_corner_with_Muizz_Street_01.jpg"
+  },
+  "cairo-tower-2": {
+    "file": "/assets/landmarks/cairo-tower-2.jpg",
+    "title": "Cairotower.jpg",
+    "artist": "Ahmedsantos",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairotower.jpg"
+  },
+  "cairo-tower-3": {
+    "file": "/assets/landmarks/cairo-tower-3.jpg",
+    "title": "Cairo Tower Egypt.jpg",
+    "artist": "Nesrine Elkhatib",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo_Tower_Egypt.jpg"
+  },
+  "cairo-tower-4": {
+    "file": "/assets/landmarks/cairo-tower-4.jpg",
+    "title": "Cairo Tower in 2025.jpg",
+    "artist": "BavKraft",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo_Tower_in_2025.jpg"
+  },
+  "giza-pyramids-2": {
+    "file": "/assets/landmarks/giza-pyramids-2.jpg",
+    "title": "Giza Pyramids during \"Forever is Now\" exhibition.jpg",
+    "artist": "Mona Hassan Abo-Abda",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_during_%22Forever_is_Now%22_exhibition.jpg"
+  },
+  "giza-pyramids-3": {
+    "file": "/assets/landmarks/giza-pyramids-3.jpg",
+    "title": "Giza Great Pyramid of Khufu (9793885004).jpg",
+    "artist": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_%289793885004%29.jpg"
+  },
+  "giza-pyramids-4": {
+    "file": "/assets/landmarks/giza-pyramids-4.jpg",
+    "title": "All Gizah Pyramids.jpg",
+    "artist": "Ricardo Liberato",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  },
+  "giza-sphinx-2": {
+    "file": "/assets/landmarks/giza-sphinx-2.jpg",
+    "title": "The Great Sphinx in front of the Pyramid of Chefren (35985409970).jpg",
+    "artist": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx_in_front_of_the_Pyramid_of_Chefren_%2835985409970%29.jpg"
+  },
+  "giza-sphinx-3": {
+    "file": "/assets/landmarks/giza-sphinx-3.jpg",
+    "title": "Great Sphinx of Giza (أبو الهول).jpg",
+    "artist": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg"
+  },
+  "giza-sphinx-4": {
+    "file": "/assets/landmarks/giza-sphinx-4.jpg",
+    "title": "Sphinx partially excavated2.jpg",
+    "artist": "Maison Bonfils (Beirut, Lebanon), photographers : Félix (1831-1885), his wife, Lydie (1837-1918) and his son, Adrien (1861-1929). Most possible done by Félix",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg"
+  },
+  "giza-gem-2": {
+    "file": "/assets/landmarks/giza-gem-2.jpg",
+    "title": "View of Pyramids of Giza from Grand Egyptian Museum.jpg",
+    "artist": "Caoimheen3",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Pyramids_of_Giza_from_Grand_Egyptian_Museum.jpg"
+  },
+  "giza-gem-3": {
+    "file": "/assets/landmarks/giza-gem-3.jpg",
+    "title": "Grand Egyptian Museum, Giza, GG, EGY (40936068103).jpg",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum%2C_Giza%2C_GG%2C_EGY_%2840936068103%29.jpg"
+  },
+  "giza-gem-4": {
+    "file": "/assets/landmarks/giza-gem-4.jpg",
+    "title": "Grand Egyptian Museum, Giza, GG, EGY (47113193424).jpg",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum%2C_Giza%2C_GG%2C_EGY_%2847113193424%29.jpg"
+  },
+  "giza-saqqara-2": {
+    "file": "/assets/landmarks/giza-saqqara-2.jpg",
+    "title": "Saqqara BW 5.jpg",
+    "artist": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saqqara_BW_5.jpg"
+  },
+  "giza-saqqara-3": {
+    "file": "/assets/landmarks/giza-saqqara-3.jpg",
+    "title": "Saqqara pyramid ver 2.jpg",
+    "artist": "Charles J. Sharp",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saqqara_pyramid_ver_2.jpg"
+  },
+  "giza-saqqara-4": {
+    "file": "/assets/landmarks/giza-saqqara-4.jpg",
+    "title": "Saqqara, Pyramid of Djoser, Ancient Egypt.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saqqara%2C_Pyramid_of_Djoser%2C_Ancient_Egypt.jpg"
+  },
+  "luxor-karnak-2": {
+    "file": "/assets/landmarks/luxor-karnak-2.jpg",
+    "title": "Templo de Karnak, Luxor, Egipto, 2022-04-03, DD 144.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_144.jpg"
+  },
+  "luxor-karnak-3": {
+    "file": "/assets/landmarks/luxor-karnak-3.jpg",
+    "title": "Karnak Khonsu Temple R01.jpg",
+    "artist": "Marc Ryckaert (MJJR)",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karnak_Khonsu_Temple_R01.jpg"
+  },
+  "luxor-karnak-4": {
+    "file": "/assets/landmarks/luxor-karnak-4.jpg",
+    "title": "Templo de Karnak, Luxor, Egipto, 2022-04-03, DD 139.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_139.jpg"
+  },
+  "luxor-valley-2": {
+    "file": "/assets/landmarks/luxor-valley-2.jpg",
+    "title": "Thebes, Luxor, Egypt, Panoramic view of the Valley of the Kings.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Luxor%2C_Egypt%2C_Panoramic_view_of_the_Valley_of_the_Kings.jpg"
+  },
+  "luxor-valley-3": {
+    "file": "/assets/landmarks/luxor-valley-3.jpg",
+    "title": "Luxor Valley of the Kings R01.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg"
+  },
+  "luxor-valley-4": {
+    "file": "/assets/landmarks/luxor-valley-4.jpg",
+    "title": "Luxor Valley of the Kings R05.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R05.jpg"
+  },
+  "luxor-hatshepsut-2": {
+    "file": "/assets/landmarks/luxor-hatshepsut-2.jpg",
+    "title": "Templo funerario de Hatshepsut, Luxor, Egipto, 2022-04-03, DD 13.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg"
+  },
+  "luxor-hatshepsut-3": {
+    "file": "/assets/landmarks/luxor-hatshepsut-3.jpg",
+    "title": "Djeser-Djeseru.Hatshepsut's temple (4).jpg",
+    "artist": "Hamerani",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djeser-Djeseru.Hatshepsut%27s_temple_%284%29.jpg"
+  },
+  "luxor-hatshepsut-4": {
+    "file": "/assets/landmarks/luxor-hatshepsut-4.jpg",
+    "title": "Templo funerario de Hatshepsut, Luxor, Egipto, 2022-04-03, DD 104.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_104.jpg"
+  },
+  "luxor-temple-2": {
+    "file": "/assets/landmarks/luxor-temple-2.jpg",
+    "title": "Templo de Luxor, Luxor, Egipto, 2022-04-01, DD 36.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_36.jpg"
+  },
+  "luxor-temple-3": {
+    "file": "/assets/landmarks/luxor-temple-3.jpg",
+    "title": "Templo de Luxor, Luxor, Egipto, 2022-04-01, DD 32.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_32.jpg"
+  },
+  "luxor-temple-4": {
+    "file": "/assets/landmarks/luxor-temple-4.jpg",
+    "title": "Templo de Luxor, Luxor, Egipto, 2022-04-01, DD 29.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_29.jpg"
+  },
+  "sinai-moses-2": {
+    "file": "/assets/landmarks/sinai-moses-2.jpg",
+    "title": "Katharinenkloster Sinai BW 2.jpg",
+    "artist": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg"
+  },
+  "sinai-moses-3": {
+    "file": "/assets/landmarks/sinai-moses-3.jpg",
+    "title": "Katharinenkloster Sinai BW 4.jpg",
+    "artist": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_4.jpg"
+  },
+  "sinai-moses-4": {
+    "file": "/assets/landmarks/sinai-moses-4.jpg",
+    "title": "Saint Catherine's Monastery, Mount Sinai morning.jpg",
+    "artist": "Abraham",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Catherine%27s_Monastery%2C_Mount_Sinai_morning.jpg"
+  },
+  "sinai-sharm-2": {
+    "file": "/assets/landmarks/sinai-sharm-2.jpg",
+    "title": "Naama Bay R01.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Naama_Bay_R01.jpg"
+  },
+  "sinai-sharm-3": {
+    "file": "/assets/landmarks/sinai-sharm-3.jpg",
+    "title": "Sharm el-Sheikh - Naama bay.jpg",
+    "artist": "Egypt Photography Vyacheslav Argenberg",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharm_el-Sheikh_-_Naama_bay.jpg"
+  },
+  "sinai-sharm-4": {
+    "file": "/assets/landmarks/sinai-sharm-4.jpg",
+    "title": "Sharm el Sheikh Naama Bay - panoramio (10).jpg",
+    "artist": "Tanya Dedyukhina",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharm_el_Sheikh_Naama_Bay_-_panoramio_%2810%29.jpg"
+  },
+  "sinai-dahab-2": {
+    "file": "/assets/landmarks/sinai-dahab-2.jpg",
+    "title": "Gulf of Aqaba shore near Dahab, Egypt, 2020.jpg",
+    "artist": "MENA Water Review",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Aqaba_shore_near_Dahab%2C_Egypt%2C_2020.jpg"
+  },
+  "sinai-dahab-3": {
+    "file": "/assets/landmarks/sinai-dahab-3.jpg",
+    "title": "Gulf of Aqaba, Dahab 2020-03-08.jpg",
+    "artist": "Alexey Komarov",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Aqaba%2C_Dahab_2020-03-08.jpg"
+  },
+  "sinai-dahab-4": {
+    "file": "/assets/landmarks/sinai-dahab-4.jpg",
+    "title": "Lighthouse Reef, Masbat Bay, Dahab 2020-03-01-1.jpg",
+    "artist": "Alexey Komarov",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lighthouse_Reef%2C_Masbat_Bay%2C_Dahab_2020-03-01-1.jpg"
+  },
+  "sinai-rasmohammed-2": {
+    "file": "/assets/landmarks/sinai-rasmohammed-2.jpg",
+    "title": "Coral (Favia favus), parque nacional Ras Muhammad, Egipto, 2022-03-27, DD 12.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coral_%28Favia_favus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-27%2C_DD_12.jpg"
+  },
+  "sinai-rasmohammed-3": {
+    "file": "/assets/landmarks/sinai-rasmohammed-3.jpg",
+    "title": "Alfombra de algas amarillas, parque nacional Ras Muhammad, Egipto, 2022-03-27, DD 42.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfombra_de_algas_amarillas%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-27%2C_DD_42.jpg"
+  },
+  "sinai-rasmohammed-4": {
+    "file": "/assets/landmarks/sinai-rasmohammed-4.jpg",
+    "title": "Morena pimienta (Gymnothorax griseus), parque nacional Ras Muhammad, Egipto, 2022-03-27, DD 185.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Morena_pimienta_%28Gymnothorax_griseus%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-27%2C_DD_185.jpg"
+  },
+  "matrouh-ageeba-2": {
+    "file": "/assets/landmarks/matrouh-ageeba-2.jpg",
+    "title": "Ageeba (The Wonder) Grotto, Marsa Matrouh, Egypt01.jpg",
+    "artist": "Mia",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ageeba_%28The_Wonder%29_Grotto%2C_Marsa_Matrouh%2C_Egypt01.jpg"
+  },
+  "matrouh-ageeba-3": {
+    "file": "/assets/landmarks/matrouh-ageeba-3.jpg",
+    "title": "Ageeba beach.jpg",
+    "artist": "Hananelmahmoudy123",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ageeba_beach.jpg"
+  },
+  "matrouh-cleopatra-2": {
+    "file": "/assets/landmarks/matrouh-cleopatra-2.jpg",
+    "title": "Cleopatra Bath, Marsa Matrouh (11).jpg",
+    "artist": "لا روسا",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cleopatra_Bath%2C_Marsa_Matrouh_%2811%29.jpg"
+  },
+  "matrouh-cleopatra-3": {
+    "file": "/assets/landmarks/matrouh-cleopatra-3.jpg",
+    "title": "Cleopatra Bath, Marsa Matrouh (22).jpg",
+    "artist": "لا روسا",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cleopatra_Bath%2C_Marsa_Matrouh_%2822%29.jpg"
+  },
+  "matrouh-cleopatra-4": {
+    "file": "/assets/landmarks/matrouh-cleopatra-4.jpg",
+    "title": "Cleopatra Bath, Marsa Matrouh (3).jpg",
+    "artist": "لا روسا",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cleopatra_Bath%2C_Marsa_Matrouh_%283%29.jpg"
+  },
+  "matrouh-siwa-2": {
+    "file": "/assets/landmarks/matrouh-siwa-2.jpg",
+    "title": "Siwa Oasis, Cleopatra's Bath, Egypt.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis%2C_Cleopatra%27s_Bath%2C_Egypt.jpg"
+  },
+  "matrouh-siwa-3": {
+    "file": "/assets/landmarks/matrouh-siwa-3.jpg",
+    "title": "Siwa Oasis, Houses in the desert, Egypt.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis%2C_Houses_in_the_desert%2C_Egypt.jpg"
+  },
+  "matrouh-siwa-4": {
+    "file": "/assets/landmarks/matrouh-siwa-4.jpg",
+    "title": "Siwa Oasis, Western Desert, Egypt.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Siwa_Oasis%2C_Western_Desert%2C_Egypt.jpg"
+  },
+  "matrouh-shali-2": {
+    "file": "/assets/landmarks/matrouh-shali-2.jpg",
+    "title": "Shali Fortress11.jpg",
+    "artist": "ولاء",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shali_Fortress11.jpg"
+  },
+  "matrouh-shali-3": {
+    "file": "/assets/landmarks/matrouh-shali-3.jpg",
+    "title": "Shali Fortress00.jpg",
+    "artist": "ولاء",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shali_Fortress00.jpg"
+  },
+  "matrouh-shali-4": {
+    "file": "/assets/landmarks/matrouh-shali-4.jpg",
+    "title": "Shali Fortress008.jpg",
+    "artist": "ولاء",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shali_Fortress008.jpg"
+  },
+  "luxor-philae": {
+    "file": "/assets/landmarks/luxor-philae.jpg",
+    "title": "Philae Temple R05.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philae_Temple_R05.jpg"
+  },
+  "luxor-philae-2": {
+    "file": "/assets/landmarks/luxor-philae-2.jpg",
+    "title": "Philae Temple R03.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philae_Temple_R03.jpg"
+  },
+  "luxor-philae-3": {
+    "file": "/assets/landmarks/luxor-philae-3.jpg",
+    "title": "File, Asuán, Egipto, 2022-04-01, DD 144.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:File%2C_Asu%C3%A1n%2C_Egipto%2C_2022-04-01%2C_DD_144.jpg"
+  },
+  "luxor-philae-4": {
+    "file": "/assets/landmarks/luxor-philae-4.jpg",
+    "title": "Philae Temple R01.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philae_Temple_R01.jpg"
+  },
+  "luxor-nubian-village": {
+    "file": "/assets/landmarks/luxor-nubian-village.jpg",
+    "title": "Girls having fun.jpg",
+    "artist": "Mona Abo-Abda",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Girls_having_fun.jpg"
+  },
+  "luxor-nubian-village-2": {
+    "file": "/assets/landmarks/luxor-nubian-village-2.jpg",
+    "title": "Nubian House, Nagaa Suhayl Gharb, AG, EGY (48026579151).jpg",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nubian_House%2C_Nagaa_Suhayl_Gharb%2C_AG%2C_EGY_%2848026579151%29.jpg"
+  },
+  "luxor-nubian-village-3": {
+    "file": "/assets/landmarks/luxor-nubian-village-3.jpg",
+    "title": "Nubian House, Nagaa Suhayl Gharb, AG, EGY (48026709012).jpg",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nubian_House%2C_Nagaa_Suhayl_Gharb%2C_AG%2C_EGY_%2848026709012%29.jpg"
+  },
+  "luxor-nubian-village-4": {
+    "file": "/assets/landmarks/luxor-nubian-village-4.jpg",
+    "title": "Nubian House, Nagaa Suhayl Gharb, AG, EGY (48026687107).jpg",
+    "artist": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nubian_House%2C_Nagaa_Suhayl_Gharb%2C_AG%2C_EGY_%2848026687107%29.jpg"
+  },
+  "luxor-high-dam": {
+    "file": "/assets/landmarks/luxor-high-dam.jpg",
+    "title": "Aswan Dam 21-2-08.jpg",
+    "artist": "Sigurd Gartmann",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_Dam_21-2-08.jpg"
+  },
+  "luxor-high-dam-2": {
+    "file": "/assets/landmarks/luxor-high-dam-2.jpg",
+    "title": "Aswan High Dam, Construction, 1964 (1).jpg",
+    "artist": "Manfred Niermann",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_High_Dam%2C_Construction%2C_1964_%281%29.jpg"
+  },
+  "luxor-high-dam-3": {
+    "file": "/assets/landmarks/luxor-high-dam-3.jpg",
+    "title": "Aswan High Dam, Construction, 1964 (2).jpg",
+    "artist": "Manfred Niermann",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_High_Dam%2C_Construction%2C_1964_%282%29.jpg"
+  },
+  "luxor-high-dam-4": {
+    "file": "/assets/landmarks/luxor-high-dam-4.jpg",
+    "title": "Aswan High Dam-1.jpg",
+    "artist": "شرف الدين",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_High_Dam-1.jpg"
+  },
+  "luxor-elephantine": {
+    "file": "/assets/landmarks/luxor-elephantine.jpg",
+    "title": "Aswan, Elephantine, felucca, Egypt, Oct 2004.jpg",
+    "artist": "Przemyslaw \"Blueshade\" Idzkiewicz.",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan%2C_Elephantine%2C_felucca%2C_Egypt%2C_Oct_2004.jpg"
+  },
+  "luxor-elephantine-2": {
+    "file": "/assets/landmarks/luxor-elephantine-2.jpg",
+    "title": "Aswan Elephantine Island R02.jpg",
+    "artist": "Marc Ryckaert",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_Elephantine_Island_R02.jpg"
+  },
+  "luxor-elephantine-3": {
+    "file": "/assets/landmarks/luxor-elephantine-3.jpg",
+    "title": "Aswan Nile R03.jpg",
+    "artist": "Marc Ryckaert (MJJR)",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_Nile_R03.jpg"
+  },
+  "luxor-elephantine-4": {
+    "file": "/assets/landmarks/luxor-elephantine-4.jpg",
+    "title": "Aswan Nile R17.jpg",
+    "artist": "Marc Ryckaert (MJJR)",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_Nile_R17.jpg"
+  },
+  "fayoum-lake-qarun": {
+    "file": "/assets/landmarks/fayoum-lake-qarun.jpg",
+    "title": "Qaroun Lake Fayoum - Egypt.jpg",
+    "artist": "Ibrahim ASHRY",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Qaroun_Lake_Fayoum_-_Egypt.jpg"
+  },
+  "fayoum-lake-qarun-2": {
+    "file": "/assets/landmarks/fayoum-lake-qarun-2.jpg",
+    "title": "Qarun Lake - El Fayoum.jpg",
+    "artist": "Aya Gallab",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Qarun_Lake_-_El_Fayoum.jpg"
+  },
+  "fayoum-lake-qarun-3": {
+    "file": "/assets/landmarks/fayoum-lake-qarun-3.jpg",
+    "title": "Lake Qaroon.jpg",
+    "artist": "Farah.Nasr27",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Qaroon.jpg"
+  },
+  "fayoum-lake-qarun-4": {
+    "file": "/assets/landmarks/fayoum-lake-qarun-4.jpg",
+    "title": "Happines comes in waves.jpg",
+    "artist": "Myousry6666",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Happines_comes_in_waves.jpg"
+  },
+  "fayoum-wadi-rayan": {
+    "file": "/assets/landmarks/fayoum-wadi-rayan.jpg",
+    "title": "Wadi El Rayan waterfalls in El fayoum, Egypt.jpg",
+    "artist": "wesam sobhy (Aswan)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wadi_El_Rayan_waterfalls_in_El_fayoum%2C_Egypt.jpg"
+  },
+  "fayoum-wadi-rayan-2": {
+    "file": "/assets/landmarks/fayoum-wadi-rayan-2.jpg",
+    "title": "Waterfalls of Wadi El Rayan, Fayoum, Egypt.jpg",
+    "artist": "Ibrahim El-Mezayen",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Waterfalls_of_Wadi_El_Rayan%2C_Fayoum%2C_Egypt.jpg"
+  },
+  "fayoum-wadi-rayan-3": {
+    "file": "/assets/landmarks/fayoum-wadi-rayan-3.jpg",
+    "title": "Wadi El Rayan, Faiyum Governorate, Egypt - panoramio.jpg",
+    "artist": "youssef_alam",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wadi_El_Rayan%2C_Faiyum_Governorate%2C_Egypt_-_panoramio.jpg"
+  },
+  "fayoum-wadi-rayan-4": {
+    "file": "/assets/landmarks/fayoum-wadi-rayan-4.jpg",
+    "title": "Wadi Rayan.jpg",
+    "artist": "Ahmed Khalil",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wadi_Rayan.jpg"
+  },
+  "fayoum-tunis-village": {
+    "file": "/assets/landmarks/fayoum-tunis-village.jpg",
+    "title": "Eveline Pottery School - Fayoum (2).JPG",
+    "artist": "Mohamed Ahmed Hassan",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eveline_Pottery_School_-_Fayoum_%282%29.JPG"
+  },
+  "fayoum-tunis-village-2": {
+    "file": "/assets/landmarks/fayoum-tunis-village-2.jpg",
+    "title": "Eveline Pottery School - Fayoum (1).JPG",
+    "artist": "Mohamed Ahmed Hassan",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eveline_Pottery_School_-_Fayoum_%281%29.JPG"
+  },
+  "fayoum-tunis-village-3": {
+    "file": "/assets/landmarks/fayoum-tunis-village-3.jpg",
+    "title": "Pottery Hands in mud.jpg",
+    "artist": "Ahmed  Kassem",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pottery_Hands_in_mud.jpg"
+  },
+  "fayoum-wadi-hitan": {
+    "file": "/assets/landmarks/fayoum-wadi-hitan.jpg",
+    "title": "Dorudon atrox fossil at Wadi El-Hitan, Egypt, March 2008.jpg",
+    "artist": "Clr202 (Christoph Rohner) at de.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorudon_atrox_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg"
+  },
+  "fayoum-wadi-hitan-2": {
+    "file": "/assets/landmarks/fayoum-wadi-hitan-2.jpg",
+    "title": "Dorudon fossil at Wadi El-Hitan, Egypt, 2014.jpg",
+    "artist": "Mohammed ali Moussa",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorudon_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_2014.jpg"
+  },
+  "fayoum-wadi-hitan-3": {
+    "file": "/assets/landmarks/fayoum-wadi-hitan-3.jpg",
+    "title": "The ancient skeleton of a whale, Wadi El-Hitan, Egypt.jpg",
+    "artist": "Katya Shaleva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_ancient_skeleton_of_a_whale%2C_Wadi_El-Hitan%2C_Egypt.jpg"
+  },
+  "fayoum-wadi-hitan-4": {
+    "file": "/assets/landmarks/fayoum-wadi-hitan-4.jpg",
+    "title": "Dorudon fossil at Wadi El-Hitan, Egypt, March 2008.jpg",
+    "artist": "Further to Fly",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorudon_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_March_2008.jpg"
+  },
+  "fayoum-tunis-village-4": {
+    "file": "/assets/landmarks/fayoum-tunis-village-4.jpg",
+    "title": "Tunis village -Fayoum by Hatem Moushir 11.JPG",
+    "artist": "Hatem Moushir",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunis_village_-Fayoum_by_Hatem_Moushir_11.JPG"
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kareem75.github.io/governorates-site/sitemap.xml
