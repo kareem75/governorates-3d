@@ -1,0 +1,30 @@
+{
+  "gov-fayoum": {
+    "file": "/assets/gov-fayoum.jpg",
+    "title": "Faiyum Oasis by Zorbey Tunçer.jpg",
+    "artist": "cynic zagor (Zorbey Tunçer)",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Faiyum_Oasis_by_Zorbey_Tun%C3%A7er.jpg"
+  },
+  "p-fayoum-pottery-vase": {
+    "file": "/assets/p-fayoum-pottery-vase.jpg",
+    "title": "Tunis Village style pottery vase (AI-generated illustrative photo)",
+    "artist": "Muse media pipeline (generated for this project)",
+    "license": "Generated for this project",
+    "source": "AI-generated"
+  },
+  "p-fayoum-pottery-plate": {
+    "file": "/assets/p-fayoum-pottery-plate.jpg",
+    "title": "Fayoum pottery plate (AI-generated illustrative photo)",
+    "artist": "Muse media pipeline (generated for this project)",
+    "license": "Generated for this project",
+    "source": "AI-generated"
+  },
+  "p-fayoum-palm-basket": {
+    "file": "/assets/p-fayoum-palm-basket.jpg",
+    "title": "Woven palm basket (AI-generated illustrative photo)",
+    "artist": "Muse media pipeline (generated for this project)",
+    "license": "Generated for this project",
+    "source": "AI-generated"
+  }
+}

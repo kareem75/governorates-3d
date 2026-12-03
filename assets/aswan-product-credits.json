@@ -1,0 +1,23 @@
+{
+  "p-luxor-nubian-basket": {
+    "file": "/assets/p-luxor-nubian-basket.jpg",
+    "title": "Hand woven basket with a cover.jpg",
+    "artist": "BalukuBrian",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_woven_basket_with_a_cover.jpg"
+  },
+  "p-luxor-karkadeh": {
+    "file": "/assets/p-luxor-karkadeh.jpg",
+    "title": "Hibiscus sabdariffa dried.jpg",
+    "artist": "Popperipopp",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hibiscus_sabdariffa_dried.jpg"
+  },
+  "p-luxor-nubian-pottery": {
+    "file": "/assets/p-luxor-nubian-pottery.jpg",
+    "title": "AI-generated product photo (Nubian painted pottery vase)",
+    "artist": "AI generated",
+    "license": "Generated for this project",
+    "source": ""
+  }
+}
