@@ -1,3 +1,6 @@
+/*
+  Hieroglyph.jsx — "Your name in hieroglyphs" page (tool lives in components/HieroglyphTool.jsx).
+*/
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
 import { getGovernorate } from "../data.js";

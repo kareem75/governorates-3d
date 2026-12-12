@@ -1,3 +1,6 @@
+/*
+  OrderConfirmation.jsx — Order confirmation page after checkout.
+*/
 import { Link, useLocation } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
 import { getProduct } from "../data.js";

@@ -1,3 +1,6 @@
+/*
+  NotFound.jsx — 404 page: link not found.
+*/
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
 

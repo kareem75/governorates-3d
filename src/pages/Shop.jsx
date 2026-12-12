@@ -1,12 +1,11 @@
 import { useMemo, useState } from "react";
-import { Link } from "react-router-dom";
-import { governorates, productTypes, productTypeEn, products, getGovernorate } from "../data.js";
+import { governorates, productTypes, productTypeEn, products } from "../data.js";
 import Reveal from "../components/Reveal.jsx";
 import WordReveal from "../components/WordReveal.jsx";
-import FavoriteButton from "../components/FavoriteButton.jsx";
+import ProductCard from "../components/ProductCard.jsx";
 import { useLanguage } from "../context/LanguageContext.jsx";
-import { useCart } from "../context/CartContext.jsx";
 
+// Price ranges for the filter
 const PRICE_RANGES = [
   { labelKey: "priceAll", min: 0, max: Infinity },
   { labelKey: "priceUpTo300", min: 0, max: 300 },
@@ -15,16 +14,20 @@ const PRICE_RANGES = [
   { labelKey: "priceOver1500", min: 1500, max: Infinity },
 ];
 
-/* متجر بترتيب جديد: فلاتر لاصقة على جنب وشبكة منتجات واسعة */
+/* Shop page:
+   Filters on the side (search + governorate + type + price + sort)
+   with a product grid using the shared ProductCard beside them */
 export default function Shop() {
-  const { t, pick, isAr, formatPrice } = useLanguage();
-  const { addItem } = useCart();
+  const { t, pick, isAr } = useLanguage();
+
+  // Filter state
   const [search, setSearch] = useState("");
   const [govFilter, setGovFilter] = useState("all");
   const [typeFilter, setTypeFilter] = useState("الكل");
   const [priceIdx, setPriceIdx] = useState(0);
   const [sort, setSort] = useState("featured");
 
+  // Filter products, then sort them
   const filtered = useMemo(() => {
     const range = PRICE_RANGES[priceIdx];
     const q = search.trim().toLowerCase();
@@ -41,11 +44,17 @@ export default function Shop() {
     return list;
   }, [search, govFilter, typeFilter, priceIdx, sort]);
 
-  const chip = (active) => `rounded-full px-3.5 py-1.5 text-xs font-extrabold transition cursor-pointer border ${active ? "text-[#241503] border-transparent" : "glass text-mist-soft hover:text-mist"}`;
-  const chipStyle = (active) => (active ? { background: "linear-gradient(92deg,#f5c451,#ff8a3d)" } : undefined);
+  // Filter chip style: active = Nubian gradient, inactive = glass
+  const chip = (active) =>
+    `rounded-full px-3.5 py-1.5 text-xs font-extrabold transition cursor-pointer border ${
+      active ? "text-[#FFFFFF] border-transparent" : "glass text-mist-soft hover:text-mist"
+    }`;
+  const chipStyle = (active) =>
+    active ? { background: "linear-gradient(92deg,#E8A317,#E85D8A)" } : undefined;
 
   return (
     <section className="max-w-7xl mx-auto px-4 pt-32 pb-20">
+      {/* ===== Page heading ===== */}
       <div className="text-center mb-10">
         <span className="eyebrow">{t("shopEyebrow")}</span>
         <WordReveal text={t("shopTitle")} className="mega-title text-4xl md:text-6xl" />
@@ -53,16 +62,31 @@ export default function Shop() {
       </div>
 
       <div className="grid gap-8 lg:grid-cols-[280px_1fr] items-start">
-        {/* الفلاتر اللاصقة */}
+        {/* ===== Filters (sticky on large screens) ===== */}
         <aside className="glass-strong rounded-[1.8rem] p-5 shadow-card lg:sticky lg:top-28">
-          <input className="field-input mb-4" type="search" placeholder={t("searchPlaceholder")} value={search} onChange={(e) => setSearch(e.target.value)} />
+          {/* Search */}
+          <input
+            className="field-input mb-4"
+            type="search"
+            placeholder={t("searchPlaceholder")}
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+          />
+
+          {/* Governorate filter */}
           <h4 className="text-xs font-extrabold text-gold mb-2">{t("filterGovernorate")}</h4>
           <div className="flex flex-wrap gap-1.5 mb-5">
-            <button type="button" className={chip(govFilter === "all")} style={chipStyle(govFilter === "all")} onClick={() => setGovFilter("all")}>{t("allGovernorates")}</button>
+            <button type="button" className={chip(govFilter === "all")} style={chipStyle(govFilter === "all")} onClick={() => setGovFilter("all")}>
+              {t("allGovernorates")}
+            </button>
             {governorates.map((g) => (
-              <button key={g.id} type="button" className={chip(govFilter === g.id)} style={chipStyle(govFilter === g.id)} onClick={() => setGovFilter(g.id)}>{pick(g, "name")}</button>
+              <button key={g.id} type="button" className={chip(govFilter === g.id)} style={chipStyle(govFilter === g.id)} onClick={() => setGovFilter(g.id)}>
+                {pick(g, "name")}
+              </button>
             ))}
           </div>
+
+          {/* Type filter */}
           <h4 className="text-xs font-extrabold text-gold mb-2">{t("filterType")}</h4>
           <div className="flex flex-wrap gap-1.5 mb-5">
             {productTypes.map((tp) => (
@@ -71,12 +95,18 @@ export default function Shop() {
               </button>
             ))}
           </div>
+
+          {/* Price filter */}
           <h4 className="text-xs font-extrabold text-gold mb-2">{t("filterPrice")}</h4>
           <div className="flex flex-wrap gap-1.5 mb-5">
             {PRICE_RANGES.map((r, i) => (
-              <button key={r.labelKey} type="button" className={chip(priceIdx === i)} style={chipStyle(priceIdx === i)} onClick={() => setPriceIdx(i)}>{t(r.labelKey)}</button>
+              <button key={r.labelKey} type="button" className={chip(priceIdx === i)} style={chipStyle(priceIdx === i)} onClick={() => setPriceIdx(i)}>
+                {t(r.labelKey)}
+              </button>
             ))}
           </div>
+
+          {/* Sort */}
           <h4 className="text-xs font-extrabold text-gold mb-2">{t("filterSort")}</h4>
           <select className="field-input cursor-pointer" value={sort} onChange={(e) => setSort(e.target.value)} aria-label={t("filterSort")}>
             <option value="featured">{t("sortFeatured")}</option>
@@ -86,52 +116,23 @@ export default function Shop() {
           </select>
         </aside>
 
+        {/* ===== Product grid ===== */}
         <div>
           <p className="text-mist-soft text-sm font-bold mb-5">{t("resultsCount", filtered.length)}</p>
+
           {filtered.length === 0 ? (
+            // No results match the filters
             <div className="glass rounded-[1.8rem] text-center py-16 px-6">
               <h3 className="mega-title text-2xl mb-2">{t("noResults")}</h3>
               <p className="text-mist-soft">{t("noResultsSub")}</p>
             </div>
           ) : (
             <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
-              {filtered.map((p, i) => {
-                const gov = getGovernorate(p.governorateId);
-                return (
-                  <Reveal key={p.id} delay={(i % 6) * 60}>
-                    <div className="flip-scene h-[380px]">
-                      <div className="flip-inner">
-                        <div className="flip-face shadow-card">
-                          <img src={p.image} alt={pick(p, "name")} loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
-                          <span className="absolute inset-0 bg-gradient-to-t from-night/85 via-night/20 to-transparent" aria-hidden="true" />
-                          {p.oldPrice && <span className="absolute top-3 start-3 text-[#241503] text-xs font-extrabold px-3 py-1 rounded-full -rotate-6" style={{ background: "linear-gradient(92deg,#f5c451,#ff8a3d)" }}>{t("sale")}</span>}
-                          <FavoriteButton type="product" id={p.id} className="absolute top-3 end-3" />
-                          <span className="absolute bottom-0 inset-x-0 p-5 block">
-                            <span className="text-xs font-extrabold block" style={{ color: gov?.theme.light }}>{pick(gov, "name")}</span>
-                            <span className="text-gold text-sm block mt-1" dir="ltr">{"★".repeat(Math.round(p.rating))} {p.rating}</span>
-                            <span className="mega-title text-xl text-white block mt-1 leading-snug">{pick(p, "name")}</span>
-                            <span className="gold-text font-black text-lg block mt-1">{formatPrice(p.price)}</span>
-                            <span className="text-white/60 text-xs font-bold block mt-2">{isAr ? "مرّر عشان تشوف التفاصيل ↻" : "Hover for details ↻"}</span>
-                          </span>
-                        </div>
-                        <div className="flip-face flip-back glass-strong p-6 flex flex-col">
-                          <span className="eyebrow">{isAr ? p.type : productTypeEn[p.type]}</span>
-                          <h3 className="mega-title text-2xl leading-snug">{pick(p, "name")}</h3>
-                          <p className="text-sm text-mist-soft leading-relaxed mt-3 flex-1 line-clamp-5">{pick(p, "description")}</p>
-                          <div className="flex items-baseline gap-2 mt-3">
-                            <strong className="gold-text text-2xl font-black">{formatPrice(p.price)}</strong>
-                            {p.oldPrice && <del className="text-mist-soft/70 text-sm">{formatPrice(p.oldPrice)}</del>}
-                          </div>
-                          <div className="flex gap-2 mt-4">
-                            <button type="button" onClick={() => addItem(p)} className="btn btn-primary flex-1">{t("addToCart")}</button>
-                            <Link to={`/product/${p.id}`} className="btn btn-outline">{isAr ? "التفاصيل" : "Details"}</Link>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </Reveal>
-                );
-              })}
+              {filtered.map((p, i) => (
+                <Reveal key={p.id} delay={(i % 6) * 60}>
+                  <ProductCard product={p} />
+                </Reveal>
+              ))}
             </div>
           )}
         </div>

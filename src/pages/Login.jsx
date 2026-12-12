@@ -1,3 +1,6 @@
+/*
+  Login.jsx — Login page (UI only, no real accounts).
+*/
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
@@ -19,7 +22,7 @@ export default function Login() {
     setErrors(errs);
     if (Object.keys(errs).length > 0) return;
 
-    // تسجيل دخول تجريبي (واجهة أمامية فقط)
+    // Demo login (front-end only)
     setSuccess(true);
     setTimeout(() => navigate("/shop"), 1200);
   };

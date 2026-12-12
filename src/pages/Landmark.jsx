@@ -1,3 +1,6 @@
+/*
+  Landmark.jsx — Single landmark page: story, photos, and visit guide.
+*/
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { getLandmark, productsByGovernorate } from "../data.js";
@@ -9,7 +12,7 @@ import ShareButtons from "../components/ShareButtons.jsx";
 import Reveal from "../components/Reveal.jsx";
 import WordReveal from "../components/WordReveal.jsx";
 
-/* صفحة معلم سينمائية: هيرو كامل الشاشة وفصول تمرير */
+/* Cinematic landmark page: full-screen hero and scrolling chapters */
 export default function Landmark() {
   const { govId, landmarkId } = useParams();
   const { t, pick, isAr } = useLanguage();
@@ -33,10 +36,10 @@ export default function Landmark() {
 
   return (
     <div>
-      {/* هيرو سينمائي */}
+      {/* Cinematic hero */}
       <section className="relative min-h-[92svh] flex items-end overflow-hidden">
         <img src={landmark.image} alt="" className="absolute inset-0 w-full h-full object-cover scale-110" />
-        <span className="absolute inset-0" style={{ background: `linear-gradient(to top, #070b18 6%, ${gov.theme.dark}66 45%, #070b1855 100%)` }} aria-hidden="true" />
+        <span className="absolute inset-0" style={{ background: `linear-gradient(to top, #FFFFFF 6%, ${gov.theme.dark}66 45%, #070b1855 100%)` }} aria-hidden="true" />
         <span className="ghost-word absolute top-28 start-0 text-[15vw] whitespace-nowrap pointer-events-none" aria-hidden="true">{isAr ? gov.name : gov.nameEn}</span>
         <div className="relative z-10 max-w-7xl mx-auto px-4 w-full pb-20 pt-40">
           <Link to={`/governorate/${gov.id}`} className="btn btn-outline !py-2 !px-5 text-sm mb-8">
@@ -64,7 +67,7 @@ export default function Landmark() {
         </div>
       </section>
 
-      {/* الحكاية */}
+      {/* Story */}
       <section className="max-w-4xl mx-auto px-4 py-20">
         <Reveal>
           <span className="eyebrow">{t("storyEyebrow")}</span>
@@ -79,11 +82,11 @@ export default function Landmark() {
         </Reveal>
       </section>
 
-      {/* المعرض */}
+      {/* Gallery */}
       <section className="max-w-7xl mx-auto px-4 pb-20">
         <Reveal>
           <WordReveal text={t("landmarkGalleryTitle")} className="mega-title text-4xl mb-8" />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 perspective-1200">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {gallery.map((src, i) => (
               <button key={src} type="button" onClick={() => setLightbox(src)} className={`group relative overflow-hidden rounded-[1.5rem] shadow-card cursor-pointer ${i === 0 ? "sm:col-span-2 sm:row-span-2" : ""}`} aria-label={`${pick(landmark, "name")} — ${i + 1}`}>
                 <img src={src} alt="" loading="lazy" className={`w-full object-cover transition duration-700 group-hover:scale-110 ${i === 0 ? "h-72 sm:h-full min-h-72" : "h-52"}`} />
@@ -95,7 +98,7 @@ export default function Landmark() {
         </Reveal>
       </section>
 
-      {/* زورها بنفسك */}
+      {/* Visit it in person */}
       <section className="max-w-7xl mx-auto px-4 pb-20">
         <Reveal>
           <WordReveal text={t("visitGuideTitle")} className="mega-title text-4xl mb-8" />
@@ -122,12 +125,12 @@ export default function Landmark() {
         </Reveal>
       </section>
 
-      {/* منتجات المحافظة */}
+      {/* Governorate products */}
       {govProducts.length > 0 && (
         <section className="max-w-7xl mx-auto px-4 pb-24">
           <Reveal>
             <WordReveal text={t("landmarkProductsTitle", pick(gov, "name"))} className="mega-title text-4xl mb-8" />
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 perspective-1200">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {govProducts.map((p) => <ProductCard key={p.id} product={p} />)}
             </div>
           </Reveal>

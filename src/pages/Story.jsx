@@ -1,3 +1,6 @@
+/*
+  Story.jsx — Single story page.
+*/
 import { Link, useParams } from "react-router-dom";
 import { getGovernorate } from "../data.js";
 import { getStory } from "../data-stories.js";
@@ -24,7 +27,7 @@ export default function Story() {
     <article>
       <section className="relative min-h-[70svh] flex items-end overflow-hidden">
         <img src={story.image} alt="" className="absolute inset-0 w-full h-full object-cover scale-110" />
-        <span className="absolute inset-0" style={{ background: `linear-gradient(to top, #070b18 6%, ${gov?.theme.dark}66 50%, #070b1855)` }} aria-hidden="true" />
+        <span className="absolute inset-0" style={{ background: `linear-gradient(to top, #FFFFFF 6%, ${gov?.theme.dark}66 50%, #070b1855)` }} aria-hidden="true" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 w-full pb-16 pt-44">
           <span className="inline-block text-xs font-extrabold text-white rounded-full px-3.5 py-1.5" style={{ background: gov?.theme.primary }}>{pick(gov, "name")}</span>
           <WordReveal as="h1" text={pick(story, "title")} className="mega-title text-[clamp(2.4rem,6.5vw,5rem)] text-white drop-shadow-2xl mt-4 leading-tight" />

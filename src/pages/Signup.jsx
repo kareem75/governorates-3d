@@ -1,3 +1,6 @@
+/*
+  Signup.jsx — Sign-up page (UI only, no real accounts).
+*/
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
@@ -21,7 +24,7 @@ export default function Signup() {
     setErrors(errs);
     if (Object.keys(errs).length > 0) return;
 
-    // إنشاء حساب تجريبي (واجهة أمامية فقط)
+    // Demo sign-up (front-end only)
     setSuccess(true);
     setTimeout(() => navigate("/login"), 1400);
   };

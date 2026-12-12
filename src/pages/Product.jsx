@@ -1,3 +1,6 @@
+/*
+  Product.jsx — Single product page: details and add to cart.
+*/
 import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { getGovernorate, getProduct, productTypeEn } from "../data.js";
@@ -37,10 +40,10 @@ export default function Product() {
             <img src={product.image} alt={pick(product, "name")} className="w-full h-full object-cover" />
             <span className="absolute inset-0 bg-gradient-to-t from-night/55 via-transparent to-transparent" aria-hidden="true" />
             {product.oldPrice && (
-              <span className="tilt-inner absolute top-4 start-4 text-[#241503] text-sm font-extrabold px-4 py-1.5 rounded-full -rotate-6" style={{ background: "linear-gradient(92deg,#f5c451,#ff8a3d)" }}>{t("sale")}</span>
+              <span className="absolute top-4 start-4 text-[#FFFFFF] text-sm font-extrabold px-4 py-1.5 rounded-full -rotate-6" style={{ background: "linear-gradient(92deg,#E8A317,#E85D8A)" }}>{t("sale")}</span>
             )}
             <FavoriteButton type="product" id={product.id} className="absolute top-4 end-4" />
-            <span className="tilt-inner absolute bottom-4 start-4 glass rounded-full px-4 py-1.5 text-sm font-bold" style={{ color: gov?.theme.light }}>{pick(gov, "name")}</span>
+            <span className="absolute bottom-4 start-4 glass rounded-full px-4 py-1.5 text-sm font-bold" style={{ color: gov?.theme.light }}>{pick(gov, "name")}</span>
           </TiltCard>
         </Reveal>
         <Reveal delay={120}>
