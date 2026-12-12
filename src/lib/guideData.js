@@ -1,10 +1,10 @@
-// المرشد المساعد — بيانات الشرح والجولة والأسئلة
-// كل الردود مبنية على بيانات الموقع الحقيقية في data.js (من غير API خارجي)
+// Guide assistant — explainer, tour, and Q&A data
+// All replies are built from the site's real data in data.js (no external API)
 
 import { governorates, products, experiences, crafts, getGovernorate, productsByGovernorate } from "../data.js";
 
-/* ---------- شرح الصفحات ---------- */
-// كل شرح: عنوان + نص + خطوات جاية (أزرار تنقّل)
+/* ---------- Page explainers ---------- */
+// Each explainer: title + text + next steps (navigation buttons)
 export function pageGuide(pathname, params = {}) {
   if (pathname === "/") {
     return {
@@ -182,7 +182,7 @@ export function pageGuide(pathname, params = {}) {
   };
 }
 
-/* ---------- الجولة التعريفية ---------- */
+/* ---------- Guided tour ---------- */
 export const tourSteps = [
   {
     to: "/",
@@ -221,7 +221,7 @@ export const tourSteps = [
   },
 ];
 
-/* ---------- أسئلة سريعة ---------- */
+/* ---------- Quick questions ---------- */
 export const quickQuestions = [
   { label: "الموقع ده فيه إيه؟", labelEn: "What's on this site?", q: "الموقع فيه إيه" },
   { label: "وديني الخريطة", labelEn: "Take me to the map", q: "وديني الخريطة" },
@@ -231,7 +231,7 @@ export const quickQuestions = [
   { label: "اعمل اسمي بالهيروغليفي", labelEn: "My name in hieroglyphs", q: "هيروغليفي" },
 ];
 
-/* ---------- محرك الإجابات المحلي ---------- */
+/* ---------- Local answer engine ---------- */
 const norm = (s) =>
   String(s || "")
     .toLowerCase()
@@ -270,14 +270,14 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
   const q = norm(raw);
   const L = (ar, en) => (isAr ? ar : en);
 
-  // تنقّل مباشر
+  // Direct navigation
   if (/(خريط|map)/.test(q)) return { text: L("تمام، يلا بينا على الخريطة — دوس على أي محافظة والجمل هيوصلك.", "Let's go to the map — tap any governorate and the camel will take you there."), to: "/map" };
   if (/(متجر|تسوق|shop|اشتري)/.test(q) && !findGov(q)) return { text: L("يلا على المتجر العام — كل المنتجات هناك بفلاتر وبحث.", "Off to the general shop — all products there with filters and search."), to: "/shop" };
   if (/(هيروغليف|hieroglyph|بردي)/.test(q)) return { text: L("دي أحلى حتة! اكتب اسمك وهيتحول لخرطوش فرعوني على بردي.", "My favorite part! Type your name and it becomes a Pharaonic cartouche on papyrus."), to: "/hieroglyph" };
   if (/(سله|cart|طلباتي)/.test(q)) return { text: L("دي سلتك — راجع منتجاتك وكمل الطلب من هنا.", "Here's your cart — review your items and check out."), to: "/cart" };
   if (/(رئيسيه|home|البدايه)/.test(q)) return { text: L("راجعين للرئيسية.", "Back to the home page."), to: "/" };
 
-  // الموقع فيه إيه
+  // What the site offers
   if (/(الموقع|site|فيه ايه|what)/.test(q)) {
     return {
       text: L(
@@ -291,7 +291,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
     };
   }
 
-  // إزاي أطلب
+  // How to order
   if (/(اطلب|طلب|دفع|شحن|order|buy|pay)/.test(q)) {
     return {
       text: L(
@@ -305,7 +305,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
     };
   }
 
-  // معلم بالاسم
+  // Landmark by name
   const found = findLandmark(q);
   if (found) {
     return {
@@ -316,7 +316,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
 
   const gov = findGov(q);
 
-  // حرف محافظة
+  // Governorate crafts
   if (gov && /(حرف|صناع|craft)/.test(q)) {
     const list = crafts[gov.id] || [];
     return {
@@ -325,7 +325,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
     };
   }
 
-  // منتجات محافظة / هدية
+  // Governorate products / gift
   if (gov && /(منتج|هدي|اشتري|سعر|product|gift|price)/.test(q)) {
     const list = productsByGovernorate(gov.id).slice(0, 3);
     return {
@@ -337,7 +337,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
     };
   }
 
-  // تجارب / رحلات
+  // Experiences / trips
   if (/(تجرب|رحل|زيار|experience|tour|visit)/.test(q)) {
     const list = gov ? experiences.filter((e) => e.governorateId === gov.id) : experiences.slice(0, 3);
     return {
@@ -349,7 +349,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
     };
   }
 
-  // محافظة عام
+  // Governorate (general)
   if (gov) {
     return {
       text: `${pick(gov, "name")} — ${pick(gov, "brief")}. ${L("معالمها", "Landmarks")}: ${gov.landmarks.map((l) => pick(l, "name")).join(isAr ? "، " : ", ")}.`,
@@ -360,7 +360,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
     };
   }
 
-  // أرخص منتجات
+  // Cheapest products
   if (/(ارخص|رخيص|cheapest|cheap)/.test(q)) {
     const list = [...products].sort((a, b) => a.price - b.price).slice(0, 3);
     return {
@@ -372,7 +372,7 @@ export function answerQuestion(raw, { pick, formatPrice, isAr }) {
     };
   }
 
-  // سلام
+  // Greetings
   if (/(سلام|اهلا|مرحبا|hi|hello)/.test(q)) {
     return { text: L("أهلاً بيك! أنا مرشدك هنا. اسألني عن أي محافظة أو معلم أو منتج، أو قولي عايز تروح فين.", "Hello! I'm your guide here. Ask me about any governorate, landmark or product, or tell me where you want to go.") };
   }

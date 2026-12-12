@@ -1,5 +1,5 @@
-// دليل زيارة المعلم — «زورها بنفسك» (مرحلة 3)
-// قيم افتراضية حسب المحافظة + تخصيص للمعالم المشهورة
+// Landmark visit guide — "Visit it yourself" (phase 3)
+// Per-governorate defaults + overrides for well-known landmarks
 
 const BY_GOV = {
   alex: {

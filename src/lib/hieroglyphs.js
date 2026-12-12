@@ -1,27 +1,27 @@
-// تحويل الأسماء (عربي / Latin) إلى رموز هيروغليفية — كل رمز بصوته الأصلي
-// الرموز من كتلة Egyptian Hieroglyphs في يونيكود (تم التحقق من أرقام Gardiner)
+// Convert names (Arabic / Latin) to hieroglyphic signs — each sign with its original sound value
+// Signs from the Unicode Egyptian Hieroglyphs block (Gardiner numbers verified)
 
-const G1 = "\u{1313F}"; // 𓄿 نسر — a
-const D58 = "\u{130C0}"; // 𓃀 رجل — b
-const V31 = "\u{133A1}"; // 𓎡 سلة — k
-const D46 = "\u{130A7}"; // 𓂧 يد — d
-const M17 = "\u{131CB}"; // 𓇋 ورقة بردي — i
-const I9 = "\u{13191}"; // 𓆑 أفعى مقرنة — f
-const W11 = "\u{133BC}"; // 𓎼 قاعدة جرة — g
-const O4 = "\u{13254}"; // 𓉔 — h
-const I10 = "\u{13193}"; // 𓆓 كوبرا — dj
-const E23 = "\u{130ED}"; // 𓃭 أسد — l
-const G17 = "\u{13153}"; // 𓅓 بومة — m
-const N35 = "\u{13216}"; // 𓈖 ماء — n
-const G43 = "\u{13171}"; // 𓅱 فرخ سمان — w
-const Q3 = "\u{132AA}"; // 𓊪 مقعد — p
-const D21 = "\u{1308B}"; // 𓂋 فم — r
-const S29 = "\u{132F4}"; // 𓋴 قماش مطوي — s
-const X1 = "\u{133CF}"; // 𓏏 رغيف — t
-const O34 = "\u{13283}"; // 𓊃 مزلاج — z
-const AA1 = "\u{1340D}"; // 𓐍 — kh
-const N37 = "\u{13219}"; // 𓈙 بركة — sh
-const D36 = "\u{1309D}"; // 𓂝 ذراع — ꜥ
+const G1 = "\u{1313F}"; // 𓄿 Egyptian vulture — a
+const D58 = "\u{130C0}"; // 𓃀 leg — b
+const V31 = "\u{133A1}"; // 𓎡 basket with handle — k
+const D46 = "\u{130A7}"; // 𓂧 hand — d
+const M17 = "\u{131CB}"; // 𓇋 reed leaf — i
+const I9 = "\u{13191}"; // 𓆑 horned viper — f
+const W11 = "\u{133BC}"; // 𓎼 jar stand — g
+const O4 = "\u{13254}"; // 𓉔 reed shelter — h
+const I10 = "\u{13193}"; // 𓆓 cobra — dj
+const E23 = "\u{130ED}"; // 𓃭 recumbent lion — l
+const G17 = "\u{13153}"; // 𓅓 owl — m
+const N35 = "\u{13216}"; // 𓈖 water ripple — n
+const G43 = "\u{13171}"; // 𓅱 quail chick — w
+const Q3 = "\u{132AA}"; // 𓊪 stool — p
+const D21 = "\u{1308B}"; // 𓂋 mouth — r
+const S29 = "\u{132F4}"; // 𓋴 folded cloth — s
+const X1 = "\u{133CF}"; // 𓏏 bread loaf — t
+const O34 = "\u{13283}"; // 𓊃 door bolt — z
+const AA1 = "\u{1340D}"; // 𓐍 placenta — kh
+const N37 = "\u{13219}"; // 𓈙 garden pool — sh
+const D36 = "\u{1309D}"; // 𓂝 forearm — ꜥ
 
 export const latinMap = {
   a: G1, b: D58, c: V31, d: D46, e: M17, f: I9, g: W11, h: O4,
@@ -53,7 +53,7 @@ export const arabicMap = {
   "ي": M17, "ى": M17, "ئ": M17,
 };
 
-// يحول الاسم إلى قائمة رموز: [{ char, sign }] — يتجاهل المسافات والحروف غير المعروفة
+// Convert a name to a list of signs: [{ char, sign }] — skips spaces and unknown letters
 export function nameToSigns(name) {
   const signs = [];
   for (const raw of String(name ?? "")) {
