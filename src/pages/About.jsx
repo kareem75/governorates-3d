@@ -1,3 +1,6 @@
+/*
+  About.jsx — About page.
+*/
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
 
@@ -26,7 +29,7 @@ export default function About() {
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {team.map((member) => (
           <article key={member.name} className="glass rounded-[1.6rem] shadow-card p-6 text-center hover:shadow-lift hover:-translate-y-1 transition-all duration-300">
-            <div className="w-16 h-16 mx-auto rounded-full text-[#241503] shadow-card font-display text-3xl font-bold flex items-center justify-center mb-4" style={{ background: "linear-gradient(135deg,#f5c451,#ff8a3d)" }}>
+            <div className="w-16 h-16 mx-auto rounded-full text-[#FFFFFF] shadow-card font-display text-3xl font-bold flex items-center justify-center mb-4" style={{ background: "linear-gradient(135deg,#E8A317,#E85D8A)" }}>
               {member.name.charAt(0)}
             </div>
             <h3 className="font-display text-xl font-bold mb-1">{member.name}</h3>

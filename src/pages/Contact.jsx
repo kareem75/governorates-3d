@@ -1,3 +1,6 @@
+/*
+  Contact.jsx — Contact page (form).
+*/
 import { useState } from "react";
 import { useLanguage } from "../context/LanguageContext.jsx";
 

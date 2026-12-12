@@ -1,3 +1,6 @@
+/*
+  Artisan.jsx — Single artisan page: story and products.
+*/
 import { Link, useParams } from "react-router-dom";
 import { getGovernorate, getProduct } from "../data.js";
 import { getArtisan } from "../data-artisans.js";
@@ -30,7 +33,7 @@ export default function Artisan() {
           <TiltCard className="relative rounded-[2rem] overflow-hidden shadow-lift aspect-[4/5] max-h-[560px] w-full">
             <img src={artisan.image} alt={pick(artisan, "name")} className="absolute inset-0 w-full h-full object-cover" />
             <span className="absolute inset-0" style={{ background: `linear-gradient(to top, ${gov?.theme.dark} 4%, transparent 55%)` }} aria-hidden="true" />
-            <span className="tilt-inner absolute bottom-5 start-5 text-white text-sm font-bold px-4 py-1.5 rounded-full" style={{ background: gov?.theme.primary }}>{pick(gov, "name")}</span>
+            <span className="absolute bottom-5 start-5 text-white text-sm font-bold px-4 py-1.5 rounded-full" style={{ background: gov?.theme.primary }}>{pick(gov, "name")}</span>
           </TiltCard>
         </Reveal>
         <Reveal delay={120}>
@@ -49,7 +52,7 @@ export default function Artisan() {
       {products.length > 0 && (
         <Reveal className="mt-16">
           <h2 className="mega-title text-3xl md:text-4xl mb-8">{t("artisanProducts")}</h2>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 perspective-1200">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {products.map((p) => <ProductCard key={p.id} product={p} />)}
           </div>
         </Reveal>

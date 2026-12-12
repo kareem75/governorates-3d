@@ -1,3 +1,6 @@
+/*
+  Artisans.jsx — All artisans page.
+*/
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { governorates, getGovernorate } from "../data.js";
@@ -7,7 +10,7 @@ import TiltCard from "../components/TiltCard.jsx";
 import Reveal from "../components/Reveal.jsx";
 import WordReveal from "../components/WordReveal.jsx";
 
-/* حرفيون بترتيب جديد: كروت بورتريه طويلة */
+/* New artisans layout: tall portrait cards */
 export default function Artisans() {
   const { t, pick } = useLanguage();
   const [govFilter, setGovFilter] = useState("all");
@@ -19,8 +22,8 @@ export default function Artisans() {
       return !q || `${a.name} ${a.nameEn} ${a.craft} ${a.craftEn}`.toLowerCase().includes(q);
     });
   }, [govFilter, search]);
-  const chip = (active) => `rounded-full px-3.5 py-1.5 text-xs font-extrabold transition cursor-pointer border ${active ? "text-[#241503] border-transparent" : "glass text-mist-soft hover:text-mist"}`;
-  const chipStyle = (active) => (active ? { background: "linear-gradient(92deg,#f5c451,#ff8a3d)" } : undefined);
+  const chip = (active) => `rounded-full px-3.5 py-1.5 text-xs font-extrabold transition cursor-pointer border ${active ? "text-[#FFFFFF] border-transparent" : "glass text-mist-soft hover:text-mist"}`;
+  const chipStyle = (active) => (active ? { background: "linear-gradient(92deg,#E8A317,#E85D8A)" } : undefined);
 
   return (
     <section className="max-w-7xl mx-auto px-4 pt-32 pb-20">
@@ -45,7 +48,7 @@ export default function Artisans() {
           <p className="text-mist-soft">{t("noResultsSub")}</p>
         </div>
       ) : (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 perspective-1200">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filtered.map((a, i) => {
             const gov = getGovernorate(a.governorateId);
             return (
@@ -53,10 +56,10 @@ export default function Artisans() {
                 <TiltCard className="relative rounded-[1.8rem] overflow-hidden shadow-card h-[460px]">
                   <Link to={`/artisan/${a.id}`} className="block h-full">
                     <img src={a.image} alt={pick(a, "name")} loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
-                    <span className="absolute inset-0" style={{ background: `linear-gradient(to top, #070b18 10%, ${gov?.theme.dark}66 55%, transparent)` }} aria-hidden="true" />
-                    <span className="tilt-inner absolute top-4 start-4 text-white text-xs font-bold px-3 py-1 rounded-full" style={{ background: gov?.theme.primary }}>{pick(gov, "name")}</span>
-                    <span className="tilt-inner absolute top-4 end-4 glass text-gold text-xs font-extrabold px-2.5 py-1 rounded-full" dir="ltr">★ {a.rating}</span>
-                    <span className="tilt-inner absolute bottom-0 inset-x-0 p-5 block">
+                    <span className="absolute inset-0" style={{ background: `linear-gradient(to top, #FFFFFF 10%, ${gov?.theme.dark}66 55%, transparent)` }} aria-hidden="true" />
+                    <span className="absolute top-4 start-4 text-white text-xs font-bold px-3 py-1 rounded-full" style={{ background: gov?.theme.primary }}>{pick(gov, "name")}</span>
+                    <span className="absolute top-4 end-4 glass text-gold text-xs font-extrabold px-2.5 py-1 rounded-full" dir="ltr">★ {a.rating}</span>
+                    <span className="absolute bottom-0 inset-x-0 p-5 block">
                       <span className="text-xs font-extrabold block" style={{ color: gov?.theme.light }}>{pick(a, "craft")} · {t("artisanYears", a.years)}</span>
                       <span className="mega-title text-2xl text-white block mt-1">{pick(a, "name")}</span>
                       <span className="text-white/75 text-sm leading-relaxed line-clamp-2 block mt-1">{pick(a, "story")}</span>

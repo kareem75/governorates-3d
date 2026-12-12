@@ -1,3 +1,6 @@
+/*
+  Cart.jsx — Cart and checkout page.
+*/
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useCart } from "../context/CartContext.jsx";
@@ -109,10 +112,10 @@ export default function Cart() {
             <legend className="field-label">{t("paymentMethod")}</legend>
             <div className="flex gap-4">
               <label className="flex items-center gap-2 cursor-pointer font-semibold">
-                <input type="radio" name="payment" value="cash" checked={form.payment === "cash"} onChange={handleChange} className="accent-[#f5c451]" /> {t("payCash")}
+                <input type="radio" name="payment" value="cash" checked={form.payment === "cash"} onChange={handleChange} className="accent-[#E8A317]" /> {t("payCash")}
               </label>
               <label className="flex items-center gap-2 cursor-pointer font-semibold">
-                <input type="radio" name="payment" value="card" checked={form.payment === "card"} onChange={handleChange} className="accent-[#f5c451]" /> {t("payCard")}
+                <input type="radio" name="payment" value="card" checked={form.payment === "card"} onChange={handleChange} className="accent-[#E8A317]" /> {t("payCard")}
               </label>
             </div>
           </fieldset>

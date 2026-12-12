@@ -1,3 +1,6 @@
+/*
+  Crafts.jsx — Traditional crafts page.
+*/
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { governorates, crafts, getGovernorate } from "../data.js";
@@ -16,8 +19,8 @@ export default function Crafts() {
     const q = search.trim().toLowerCase();
     return !q || `${c.name} ${c.nameEn} ${c.desc} ${c.descEn}`.toLowerCase().includes(q);
   });
-  const chip = (active) => `rounded-full px-3.5 py-1.5 text-xs font-extrabold transition cursor-pointer border ${active ? "text-[#241503] border-transparent" : "glass text-mist-soft hover:text-mist"}`;
-  const chipStyle = (active) => (active ? { background: "linear-gradient(92deg,#f5c451,#ff8a3d)" } : undefined);
+  const chip = (active) => `rounded-full px-3.5 py-1.5 text-xs font-extrabold transition cursor-pointer border ${active ? "text-[#FFFFFF] border-transparent" : "glass text-mist-soft hover:text-mist"}`;
+  const chipStyle = (active) => (active ? { background: "linear-gradient(92deg,#E8A317,#E85D8A)" } : undefined);
 
   return (
     <section className="max-w-7xl mx-auto px-4 pt-32 pb-20">
@@ -42,7 +45,7 @@ export default function Crafts() {
           <p className="text-mist-soft">{t("noResultsSub")}</p>
         </div>
       ) : (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 perspective-1200">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((craft, i) => {
             const gov = getGovernorate(craft.governorateId);
             return (
@@ -50,9 +53,9 @@ export default function Crafts() {
                 <TiltCard className="glass rounded-[1.6rem] overflow-hidden shadow-card h-full flex flex-col">
                   <div className="relative aspect-[16/10] overflow-hidden">
                     <img src={craft.image} alt={pick(craft, "name")} loading="lazy" className="w-full h-full object-cover hover:scale-110 transition duration-700" />
-                    <span className="tilt-inner-sm absolute top-3 start-3 text-white text-xs font-bold px-3 py-1 rounded-full" style={{ background: gov?.theme.primary }}>{pick(gov, "name")}</span>
+                    <span className="absolute top-3 start-3 text-white text-xs font-bold px-3 py-1 rounded-full" style={{ background: gov?.theme.primary }}>{pick(gov, "name")}</span>
                   </div>
-                  <div className="tilt-inner-sm p-5 flex flex-col flex-1">
+                  <div className="p-5 flex flex-col flex-1">
                     <h3 className="font-display text-xl font-bold">{pick(craft, "name")}</h3>
                     <p className="text-sm text-mist-soft leading-relaxed flex-1 mt-1">{pick(craft, "desc")}</p>
                     <Link to={`/governorate/${craft.governorateId}`} className="btn btn-primary btn-block mt-4">{t("exploreGovernorate")}</Link>

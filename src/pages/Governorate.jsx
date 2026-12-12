@@ -1,3 +1,6 @@
+/*
+  Governorate.jsx — Single governorate page: landmarks, crafts, products, and artisans.
+*/
 import { Link, useParams } from "react-router-dom";
 import { getGovernorate, productsByGovernorate, craftsByGovernorate, experiences } from "../data.js";
 import { artisansByGovernorate } from "../data-artisans.js";
@@ -8,7 +11,7 @@ import Reveal from "../components/Reveal.jsx";
 import WordReveal from "../components/WordReveal.jsx";
 import Counter from "../components/Counter.jsx";
 
-/* صفحة محافظة بترتيب جديد: صورة لاصقة على جنب والمحتوى بيتمرر جنبها */
+/* New governorate layout: sticky side image, scrolling content beside it */
 export default function Governorate() {
   const { id } = useParams();
   const { t, pick, isAr } = useLanguage();
@@ -29,12 +32,12 @@ export default function Governorate() {
   return (
     <div className="pt-28">
       <div className="max-w-7xl mx-auto px-4 grid gap-10 lg:grid-cols-[42%_58%] items-start">
-        {/* الصورة اللاصقة */}
+        {/* Sticky image */}
         <div className="lg:sticky lg:top-28">
           <TiltCard className="relative rounded-[2rem] overflow-hidden shadow-lift h-[420px] lg:h-[calc(100svh-9rem)]">
             <img src={gov.image} alt={pick(gov, "name")} className="absolute inset-0 w-full h-full object-cover" />
             <span className="absolute inset-0" style={{ background: `linear-gradient(to top, ${gov.theme.dark} 6%, transparent 55%)` }} aria-hidden="true" />
-            <span className="tilt-inner absolute bottom-0 inset-x-0 p-7 block">
+            <span className="absolute bottom-0 inset-x-0 p-7 block">
               <span className="inline-block text-[11px] font-extrabold text-white rounded-full px-3 py-1 mb-2" style={{ background: gov.theme.primary }}>{t("governorateWord")}</span>
               <span className="mega-title text-[clamp(2.4rem,5vw,4rem)] text-white block drop-shadow-2xl">{pick(gov, "name")}</span>
               <span className="text-white/85 font-bold" dir="ltr">{isAr ? gov.nameEn : gov.name}</span>
@@ -46,7 +49,7 @@ export default function Governorate() {
           </TiltCard>
         </div>
 
-        {/* المحتوى المتمرر */}
+        {/* Scrolling content */}
         <div className="pb-10">
           <Reveal>
             <p className="text-xl font-bold leading-relaxed">{pick(gov, "brief")}</p>
@@ -71,16 +74,16 @@ export default function Governorate() {
 
           <Reveal className="mt-12">
             <WordReveal as="h3" text={t("landmarksTitle")} className="mega-title text-3xl mb-6" />
-            <div className="grid gap-4 sm:grid-cols-2 perspective-1200">
+            <div className="grid gap-4 sm:grid-cols-2">
               {gov.landmarks.map((lm, i) => (
                 <Reveal key={lm.id} delay={i * 60}>
                   <TiltCard className="glass rounded-[1.5rem] overflow-hidden shadow-card h-full">
                     <Link to={`/governorate/${gov.id}/landmark/${lm.id}`} className="block">
                       <span className="relative block aspect-[16/9] overflow-hidden">
                         <img src={lm.image} alt={pick(lm, "name")} loading="lazy" className="w-full h-full object-cover hover:scale-110 transition duration-700" />
-                        <span className="tilt-inner-sm absolute top-3 start-3 mega-title text-2xl text-white/90 drop-shadow" dir="ltr">{String(i + 1).padStart(2, "0")}</span>
+                        <span className="absolute top-3 start-3 mega-title text-2xl text-white/90 drop-shadow" dir="ltr">{String(i + 1).padStart(2, "0")}</span>
                       </span>
-                      <span className="tilt-inner-sm block p-4">
+                      <span className="block p-4">
                         <span className="font-display text-lg font-bold block">{pick(lm, "name")}</span>
                         <span className="text-sm text-mist-soft leading-relaxed line-clamp-2 block mt-1">{pick(lm, "desc")}</span>
                       </span>
@@ -142,7 +145,7 @@ export default function Governorate() {
           {products.length > 0 && (
             <Reveal className="mt-12">
               <WordReveal as="h3" text={t("topProductsTitle")} className="mega-title text-3xl mb-6" />
-              <div className="grid gap-5 sm:grid-cols-2 perspective-1200">
+              <div className="grid gap-5 sm:grid-cols-2">
                 {products.map((p) => <ProductCard key={p.id} product={p} />)}
               </div>
             </Reveal>
