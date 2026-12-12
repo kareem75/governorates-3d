@@ -1,7 +1,10 @@
+/*
+  ShareButtons.jsx — share buttons (WhatsApp / Facebook / copy link).
+*/
 import { useState } from "react";
 import { useLanguage } from "../context/LanguageContext.jsx";
 
-/* أزرار مشاركة: واتساب / فيسبوك / نسخ اللينك */
+/* Share buttons: WhatsApp / Facebook / copy link */
 export default function ShareButtons({ title }) {
   const { t } = useLanguage();
   const [copied, setCopied] = useState(false);

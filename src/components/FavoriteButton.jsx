@@ -1,6 +1,9 @@
+/*
+  FavoriteButton.jsx — heart button: adds/removes a favorite.
+*/
 import { useFavorites } from "../context/FavoritesContext.jsx";
 
-/* زر قلب للمفضلة — type: product | landmark */
+/* Favorite heart button — type: product | landmark */
 export default function FavoriteButton({ type, id, className = "" }) {
   const { toggleProduct, toggleLandmark, isProductFav, isLandmarkFav } = useFavorites();
   const active = type === "product" ? isProductFav(id) : isLandmarkFav(id);

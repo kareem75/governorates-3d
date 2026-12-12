@@ -2,16 +2,17 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
 import { useCart } from "../context/CartContext.jsx";
-import { gsap, prefersReducedMotion } from "../lib/gsap.js";
 import { pageGuide, tourSteps, quickQuestions, answerQuestion } from "../lib/guideData.js";
 import HieroglyphTool from "./HieroglyphTool.jsx";
 
 /* ============================================================
-   المرشد المساعد — يمشي مع المستخدم في كل صفحة ويشرحله الموقع
-   تطوير للروبوت الفرعوني العائم: جولة تعريفية + شرح كل صفحة
-   + أسئلة وشات من بيانات الموقع + أداة الهيروغليفي في تبويب
+   Guide assistant — accompanies the user on every page and explains the site
+   Evolution of the floating pharaoh robot: intro tour + per-page explanations
+   + Q&A chat powered by site data + hieroglyph tool in a tab
+   All animation via useState + Tailwind transition classes
    ============================================================ */
 
+// ===== Pharaoh robot icon (SVG drawing) =====
 function RobotIcon() {
   return (
     <svg viewBox="0 0 64 64" className="w-11 h-11" aria-hidden="true">
@@ -47,9 +48,12 @@ function RobotIcon() {
   );
 }
 
-const ENABLED_KEY = "hekaya-guide-enabled";
-const TOUR_KEY = "hekaya-guide-tour-seen";
+// localStorage keys
+const ENABLED_KEY = "hekaya-guide-enabled"; // Whether the guide is enabled or hidden
+const TOUR_KEY = "hekaya-guide-tour-seen"; // Whether the first-visit bubble was seen
 
+// ===== Parse page ids from the URL =====
+// Example: /governorate/luxor/landmark/karnak → { govId, landmarkId }
 function parseParams(pathname) {
   const lm = pathname.match(/^\/governorate\/([^/]+)\/landmark\/([^/]+)/);
   if (lm) return { govId: lm[1], landmarkId: lm[2] };
@@ -61,6 +65,7 @@ function parseParams(pathname) {
 }
 
 export default function GuideAssistant() {
+  // ===== Data and state =====
   const { t, pick, formatPrice, isAr } = useLanguage();
   const { count: cartCount } = useCart();
   const { pathname } = useLocation();
@@ -69,30 +74,23 @@ export default function GuideAssistant() {
   const [enabled, setEnabled] = useState(() => {
     try { return localStorage.getItem(ENABLED_KEY) !== "off"; } catch { return true; }
   });
-  const [open, setOpen] = useState(false);
-  const [tab, setTab] = useState("guide");
-  const [tourStep, setTourStep] = useState(-1);
-  const [showBubble, setShowBubble] = useState(false);
-  const [messages, setMessages] = useState([]);
-  const [input, setInput] = useState("");
+  const [open, setOpen] = useState(false); // Panel mounted in the page?
+  const [shown, setShown] = useState(false); // Panel visible? (drives the open/close animation)
+  const [tab, setTab] = useState("guide"); // Active tab: guide / ask / hiero
+  const [tourStep, setTourStep] = useState(-1); // Tour step (-1 = no tour)
+  const [showBubble, setShowBubble] = useState(false); // First-visit bubble
+  const [messages, setMessages] = useState([]); // Chat messages
+  const [input, setInput] = useState(""); // User's question input
 
-  const btnRef = useRef(null);
-  const overlayRef = useRef(null);
-  const panelRef = useRef(null);
-  const closeRef = useRef(null);
-  const chatEndRef = useRef(null);
+  const closeRef = useRef(null); // Close button (focused on open)
+  const chatEndRef = useRef(null); // End of chat (for auto-scrolling down)
+  const closeTimerRef = useRef(null); // Panel close timer (cancelled if reopened quickly)
 
+  // Current page explanation from the guide data
   const guide = useMemo(() => pageGuide(pathname, parseParams(pathname)), [pathname]);
   const touring = tourStep >= 0;
 
-  // طفو الزر
-  useEffect(() => {
-    if (!enabled || prefersReducedMotion() || !btnRef.current) return undefined;
-    const tween = gsap.to(btnRef.current, { y: -7, duration: 1.6, yoyo: true, repeat: -1, ease: "sine.inOut" });
-    return () => tween.kill();
-  }, [enabled]);
-
-  // فقاعة أول زيارة
+  // ===== First-visit bubble: show after 2s if not seen yet =====
   useEffect(() => {
     if (!enabled) return undefined;
     let seen = false;
@@ -102,41 +100,49 @@ export default function GuideAssistant() {
     return () => clearTimeout(id);
   }, [enabled]);
 
-  // فتح/قفل اللوحة
+  // Close panel: hide it first (slide-down), then unmount after 200ms
+  const handleClose = () => {
+    setShown(false);
+    closeTimerRef.current = setTimeout(() => setOpen(false), 200);
+  };
+
+  // ===== On panel open =====
+  // Wait a tick, then set shown = true so the transition classes
+  // slide the panel up. Also lock page scroll behind it,
+  // focus the close button, and let Escape close it.
   useEffect(() => {
     if (!open) return undefined;
-    if (!prefersReducedMotion()) {
-      gsap.fromTo(overlayRef.current, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power1.out" });
-      gsap.fromTo(panelRef.current, { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out", clearProps: "transform" });
-    }
+    const id = setTimeout(() => setShown(true), 10);
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     closeRef.current?.focus();
     const onKey = (e) => { if (e.key === "Escape") handleClose(); };
     document.addEventListener("keydown", onKey);
-    return () => { document.body.style.overflow = prev; document.removeEventListener("keydown", onKey); };
+    return () => { clearTimeout(id); document.body.style.overflow = prev; document.removeEventListener("keydown", onKey); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open]);
 
+  // ===== Chat: auto-scroll to the latest message =====
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
   }, [messages, tab]);
 
+  // ===== Helpers =====
   const markTourSeen = () => { try { localStorage.setItem(TOUR_KEY, "1"); } catch { /* ignore */ } };
 
-  const handleClose = () => {
-    if (prefersReducedMotion() || !panelRef.current) { setOpen(false); return; }
-    gsap.to(panelRef.current, { y: 50, opacity: 0, duration: 0.22, ease: "power2.in" });
-    gsap.to(overlayRef.current, { opacity: 0, duration: 0.22, ease: "power1.in", onComplete: () => setOpen(false) });
-  };
-
+  // Open the panel on a specific tab
   const openPanel = (which = "guide") => {
+    clearTimeout(closeTimerRef.current);
+    if (open) setShown(true); // If it was closing, show it again (cancels any pending close)
     setTab(which);
     setShowBubble(false);
     setOpen(true);
   };
 
+  // Start the intro tour from the first step
   const startTour = () => {
+    clearTimeout(closeTimerRef.current);
+    if (open) setShown(true); // If it was closing, show it again
     setShowBubble(false);
     setTab("guide");
     setTourStep(0);
@@ -144,6 +150,7 @@ export default function GuideAssistant() {
     navigate(tourSteps[0].to);
   };
 
+  // Next tour step (or finish if done)
   const tourNext = () => {
     const next = tourStep + 1;
     if (next >= tourSteps.length) {
@@ -155,20 +162,26 @@ export default function GuideAssistant() {
     navigate(tourSteps[next].to);
   };
 
+  // Skip/finish the tour
   const endTour = () => { setTourStep(-1); markTourSeen(); };
 
+  // Hide the guide entirely (a small button remains to restore it)
   const disableGuide = () => {
     setEnabled(false);
     setOpen(false);
+    setShown(false);
     setShowBubble(false);
     try { localStorage.setItem(ENABLED_KEY, "off"); } catch { /* ignore */ }
   };
 
+  // Show the guide again
   const enableGuide = () => {
     setEnabled(true);
     try { localStorage.setItem(ENABLED_KEY, "on"); } catch { /* ignore */ }
   };
 
+  // Chat question: append the user's question and the guide's reply,
+  // and navigate to any suggested page after a short delay
   const ask = (raw) => {
     const text = String(raw || "").trim();
     if (!text) return;
@@ -180,8 +193,10 @@ export default function GuideAssistant() {
     }
   };
 
+  // Navigate to a page from the explanation buttons
   const goTo = (to) => { navigate(to); };
 
+  // ===== Guide hidden: only a small restore button =====
   if (!enabled) {
     return (
       <button
@@ -196,6 +211,7 @@ export default function GuideAssistant() {
     );
   }
 
+  // Panel tabs
   const tabs = [
     { id: "guide", label: t("guideTabGuide") },
     { id: "ask", label: t("guideTabAsk") },
@@ -204,7 +220,7 @@ export default function GuideAssistant() {
 
   return (
     <>
-      {/* الزر العائم + فقاعة أول زيارة */}
+      {/* Floating button + first-visit bubble */}
       <div className="fixed bottom-5 end-5 z-50">
         {showBubble && !open && (
           <div className="absolute bottom-full mb-3 end-0 w-64 bg-cream border-2 border-gold rounded-3xl shadow-lift p-4 text-start">
@@ -225,34 +241,32 @@ export default function GuideAssistant() {
             {t("guideName")}
           </span>
           <button
-            ref={btnRef}
             type="button"
             onClick={() => openPanel("guide")}
             aria-haspopup="dialog"
             aria-expanded={open}
             aria-label={t("guideName")}
             title={t("guideName")}
-            className="relative w-16 h-16 rounded-full bg-gradient-to-br from-nile to-ink ring-2 ring-gold shadow-lift flex items-center justify-center cursor-pointer hover:scale-105 transition-transform"
+            className="relative w-16 h-16 rounded-full bg-gradient-to-br from-nile to-ink ring-2 ring-gold shadow-lift flex items-center justify-center cursor-pointer hover:scale-105 transition-transform animate-floaty"
           >
             <RobotIcon />
           </button>
         </div>
       </div>
 
-      {/* لوحة المرشد */}
+      {/* Guide panel */}
       {open && (
         <div
-          ref={overlayRef}
-          className="fixed inset-0 z-[60] bg-ink/55 backdrop-blur-[2px] flex items-end sm:items-center justify-center sm:p-6"
+          className={`fixed inset-0 z-[60] bg-ink/55 backdrop-blur-[2px] flex items-end sm:items-center justify-center sm:p-6 motion-safe:transition-opacity motion-safe:duration-200 ${shown ? "opacity-100" : "opacity-0"}`}
           onClick={(e) => { if (e.target === e.currentTarget) handleClose(); }}
         >
           <div
-            ref={panelRef}
             role="dialog"
             aria-modal="true"
             aria-label={t("guideName")}
-            className="bg-sand w-full sm:max-w-xl max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl shadow-lift"
+            className={`bg-sand w-full sm:max-w-xl max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl shadow-lift motion-safe:transition-all motion-safe:duration-300 ${shown ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16"}`}
           >
+            {/* Panel header: title + close button + tabs */}
             <div className="sticky top-0 bg-sand/95 backdrop-blur px-6 py-4 border-b border-gold/40 z-10">
               <div className="flex items-center justify-between gap-4">
                 <h3 className="font-display text-2xl font-bold flex items-center gap-2">
@@ -280,6 +294,7 @@ export default function GuideAssistant() {
             </div>
 
             <div className="p-6">
+              {/* ===== Guide & tour tab ===== */}
               {tab === "guide" && (
                 <div className="space-y-5">
                   {touring ? (
@@ -327,6 +342,7 @@ export default function GuideAssistant() {
                 </div>
               )}
 
+              {/* ===== Q&A chat tab ===== */}
               {tab === "ask" && (
                 <div className="space-y-4">
                   <div className="flex flex-wrap gap-2">
@@ -348,7 +364,7 @@ export default function GuideAssistant() {
                           {m.links && (
                             <div className="flex flex-wrap gap-1.5 mt-2">
                               {m.links.map((l) => (
-                                <Link key={l.to + l.label} to={l.to} onClick={() => setOpen(false)} className="rounded-full bg-terra text-cream text-xs font-bold px-3 py-1 hover:bg-terra-dark transition">
+                                <Link key={l.to + l.label} to={l.to} onClick={() => { setOpen(false); setShown(false); }} className="rounded-full bg-terra text-cream text-xs font-bold px-3 py-1 hover:bg-terra-dark transition">
                                   {l.label}
                                 </Link>
                               ))}
@@ -378,6 +394,7 @@ export default function GuideAssistant() {
                 </div>
               )}
 
+              {/* ===== Hieroglyph tool tab ===== */}
               {tab === "hiero" && <HieroglyphTool />}
             </div>
           </div>

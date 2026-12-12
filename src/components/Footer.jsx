@@ -1,3 +1,6 @@
+/*
+  Footer.jsx — footer shown on every page: links + governorate names.
+*/
 import { Link } from "react-router-dom";
 import { governorates } from "../data.js";
 import { useLanguage } from "../context/LanguageContext.jsx";

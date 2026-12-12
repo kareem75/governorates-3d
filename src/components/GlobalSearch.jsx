@@ -1,10 +1,13 @@
+/*
+  GlobalSearch.jsx — site-wide search (governorates, landmarks, products).
+*/
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { governorates, products, crafts } from "../data.js";
 import { artisans } from "../data-artisans.js";
 import { useLanguage } from "../context/LanguageContext.jsx";
 
-/* بحث شامل — يدور في محافظات ومعالم ومنتجات وحرف وحرفيين */
+/* Global search — matches governorates, landmarks, products, crafts, and artisans */
 export default function GlobalSearch({ onClose }) {
   const { t, pick } = useLanguage();
   const navigate = useNavigate();
@@ -60,7 +63,7 @@ export default function GlobalSearch({ onClose }) {
             ref={inputRef}
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            onKeyDown={(e) => { if (e.key === "Enter" && total > 0) { /* أول نتيجة */ } }}
+            onKeyDown={(e) => { if (e.key === "Enter" && total > 0) { /* first result */ } }}
             placeholder={t("searchGlobalPlaceholder")}
             className="field-input flex-1"
             type="search"
