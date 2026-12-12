@@ -1,4 +1,4 @@
-// حكايات المحافظات — حكاية لكل محافظة (مرحلة 3)
+// Governorate stories — one story per governorate (phase 3)
 const BASE = import.meta.env.BASE_URL;
 
 export const stories = [

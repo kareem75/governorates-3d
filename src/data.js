@@ -1,6 +1,6 @@
-// بيانات المحافظات والمنتجات — من كل محافظة حكاية (عربي / English)
+// Governorate and product data — "A Story from Every Governorate" (Arabic / English)
 
-// قاعدة مسارات الصور — تعمل محلياً ('/') وعلى GitHub Pages ('/governorates-site/')
+// Image path base — works locally ('/') and on GitHub Pages ('/governorates-site/')
 const BASE = import.meta.env.BASE_URL;
 
 export const governorates = [
@@ -213,7 +213,7 @@ export const productTypeEn = {
 };
 
 export const products = [
-  // الإسكندرية
+  // Alexandria
   {
     id: 1,
     name: "صينية نحاس منقوشة يدوياً",
@@ -258,7 +258,7 @@ export const products = [
     specsEn: ["Material: 925 sterling silver", "Weight: 18 grams", "Handmade", "Elegant gift box"],
     image: BASE + "assets/p-alex-silver.webp",
   },
-  // القاهرة
+  // Cairo
   {
     id: 4,
     name: "فانوس نحاس قاهري تقليدي",
@@ -317,7 +317,7 @@ export const products = [
     specsEn: ["Volume: 100 ml", "Concentration: parfum", "Notes: musk, amber, oud", "All-day longevity"],
     image: BASE + "assets/p-cairo-perfume.jpg",
   },
-  // الجيزة
+  // Giza
   {
     id: 8,
     name: "لوحة بردي — محاكمة الموتى",
@@ -375,7 +375,7 @@ export const products = [
     specsEn: ["Material: 100% natural papyrus", "Size: 20×30 cm", "Your name hand-painted in hieroglyphs", "Inside a royal cartouche", "Hand-painted with natural colors"],
     image: BASE + "assets/p-giza-papyrus1.webp",
   },
-  // الأقصر
+  // Luxor
   {
     id: 15,
     name: "تمثال ألباستر فرعوني",
@@ -461,7 +461,7 @@ export const products = [
     specsEn: ["Material: fired clay", "Height: 32 cm", "Nubian hand-painting", "Each piece is unique"],
     image: BASE + "assets/p-luxor-nubian-pottery.jpg",
   },
-  // جنوب سيناء
+  // South Sinai
   {
     id: 11,
     name: "وسادة تطريز بدوي سيناوي",
@@ -505,7 +505,7 @@ export const products = [
     specsEn: ["Weight: 100 grams", "100% natural wild", "Hand-picked from Saint Catherine mountains", "Store in a dry place"],
     image: BASE + "assets/p-sinai-thyme.jpg",
   },
-  // مطروح
+  // Matrouh
   {
     id: 18,
     name: "زيت زيتون سيوة البكر",
@@ -549,7 +549,7 @@ export const products = [
     specsEn: ["Weight: 1 kg", "From Siwa palms", "Natural, no added sugar", "Sealed pack"],
     image: BASE + "assets/p-matrouh-dates.jpg",
   },
-  // الفيوم
+  // Fayoum
   {
     id: 24,
     name: "مزهرية فخار من قرية تونس",
@@ -593,7 +593,7 @@ export const products = [
     specsEn: ["Material: natural palm fronds", "Diameter: 32 cm", "Handwoven", "Eco-friendly"],
     image: BASE + "assets/p-fayoum-palm-basket.jpg",
   },
-  // المنيا
+  // Minya
   {
     id: 27,
     name: "عسل أسود صعيدي أصلي",
@@ -651,7 +651,7 @@ export const products = [
     specsEn: ["Material: natural clay pottery", "Height: 35 cm", "Handmade", "Keeps water cool"],
     image: BASE + "assets/p-qena-pottery.jpg",
   },
-  // قنا
+  // Qena
   {
     id: 31,
     name: "طاجن فخار الجراجوس",
@@ -711,9 +711,9 @@ export const products = [
   },
 ];
 
-// أفضل التجارب السياحية (تظهر في الشريط الجانبي لصفحة الخريطة) — 3 تجارب لكل محافظة
+// Top tourist experiences (shown in the map page sidebar) — 3 per governorate
 export const experiences = [
-  // الإسكندرية
+  // Alexandria
   {
     id: "alex-walk",
     icon: "lighthouse",
@@ -744,7 +744,7 @@ export const experiences = [
     metaEn: "At sunset",
     rating: 4.8,
   },
-  // القاهرة
+  // Cairo
   {
     id: "cairo-khan",
     icon: "bazaar",
@@ -775,7 +775,7 @@ export const experiences = [
     metaEn: "2-3 hours",
     rating: 4.8,
   },
-  // الجيزة
+  // Giza
   {
     id: "giza-tour",
     icon: "pyramid",
@@ -806,7 +806,7 @@ export const experiences = [
     metaEn: "Half day",
     rating: 4.9,
   },
-  // الأقصر
+  // Luxor
   {
     id: "luxor-balloon",
     icon: "balloon",
@@ -867,7 +867,7 @@ export const experiences = [
     metaEn: "Evening",
     rating: 4.8,
   },
-  // جنوب سيناء
+  // South Sinai
   {
     id: "sinai-sunrise",
     icon: "mountain",
@@ -898,7 +898,7 @@ export const experiences = [
     metaEn: "Half day",
     rating: 4.7,
   },
-  // مطروح
+  // Matrouh
   {
     id: "matrouh-ageeba",
     icon: "beach",
@@ -929,7 +929,7 @@ export const experiences = [
     metaEn: "2 hours",
     rating: 4.6,
   },
-  // الفيوم
+  // Fayoum
   {
     id: "fayoum-hitan",
     icon: "desert",
@@ -960,7 +960,7 @@ export const experiences = [
     metaEn: "Half day",
     rating: 4.8,
   },
-  // المنيا
+  // Minya
   {
     id: "minya-amarna",
     icon: "temple",
@@ -991,7 +991,7 @@ export const experiences = [
     metaEn: "Half day",
     rating: 4.6,
   },
-  // قنا
+  // Qena
   {
     id: "qena-dendera",
     icon: "temple",
@@ -1024,7 +1024,7 @@ export const experiences = [
   },
 ];
 
-// معلومات سريعة عن كل محافظة (تظهر في الشريط الجانبي لصفحة الخريطة)
+// Quick facts for each governorate (shown in the map page sidebar)
 export const govQuickInfo = {
   alex: {
     region: "الساحل الشمالي الغربي على البحر المتوسط والصحراء الغربية",
@@ -1076,8 +1076,8 @@ export const govQuickInfo = {
   },
 };
 
-// ===== أشهر الحرف والصناعات التراثية لكل محافظة (تظهر في عمود تفاصيل المحافظة بصفحة الخريطة) =====
-// لإضافة حرفة جديدة: أضف عنصراً بنفس الشكل تحت مفتاح المحافظة، وضع صورتها في public/assets/crafts/
+// ===== Signature heritage crafts and industries per governorate (shown in the map page details column) =====
+// To add a craft: add an item in the same shape under the governorate key, and put its image in public/assets/crafts/
 export const crafts = {
   alex: [
     {
@@ -1339,19 +1339,19 @@ export const crafts = {
 
 export const craftsByGovernorate = (govId) => crafts[govId] || [];
 
-// المعلم المميز لكل محافظة (يظهر في بطاقة «المُختار» بصفحة الخريطة)
+// Featured landmark per governorate (shown in the "Featured" card on the map page)
 export const featuredLandmarkIndex = {
-  alex: 0, // قلعة قايتباي
-  cairo: 3, // برج القاهرة
-  giza: 0, // أهرامات الجيزة
-  luxor: 3, // معبد الأقصر
-  sinai: 0, // جبل موسى وسانت كاترين
-  fayoum: 0, // وادي الحيتان
-  minya: 0, // تل العمارنة
-  qena: 0, // معبد دندرة
+  alex: 0, // Qaitbey Citadel
+  cairo: 3, // Cairo Tower
+  giza: 0, // Pyramids of Giza
+  luxor: 3, // Luxor Temple
+  sinai: 0, // Mount Sinai and Saint Catherine
+  fayoum: 0, // Wadi Al-Hitan
+  minya: 0, // Tell el-Amarna
+  qena: 0, // Dendera Temple
 };
 
-// معرّفات قديمة مدمجة: روابط مطروح القديمة تتحول إلى مدخل «الإسكندرية ومطروح»
+// Merged legacy IDs: old Matrouh links resolve to the "Alexandria and Matrouh" entry
 export const GOV_ALIASES = { matrouh: "alex" };
 export const resolveGovId = (id) => GOV_ALIASES[id] || id;
 
@@ -1360,10 +1360,10 @@ export const getProduct = (id) => products.find((p) => String(p.id) === String(i
 export const productsByGovernorate = (govId) => products.filter((p) => p.governorateId === govId);
 export const formatPrice = (n) => `${n.toLocaleString("ar-EG")} ج.م`;
 
-// ===== تفاصيل صفحات المعالم: وصف مطوّل + حقائق + معرض صور =====
-// المفتاح = معرّف المعلم (id) داخل كل محافظة
+// ===== Landmark page details: long description + facts + photo gallery =====
+// Key = landmark ID (id) within each governorate
 export const landmarkDetails = {
-  // ---------- الإسكندرية ----------
+  // ---------- Alexandria ----------
   qaitbay: {
     gallery: [BASE + "assets/landmarks/alex-qaitbay.jpg", BASE + "assets/landmarks/alex-qaitbay-2.jpg", BASE + "assets/landmarks/alex-qaitbay-3.jpg", BASE + "assets/landmarks/alex-qaitbay-4.jpg"],
     longDesc: [
@@ -1417,7 +1417,7 @@ export const landmarkDetails = {
     factsEn: { location: "Montaza, eastern Alexandria", era: "Monarchy era (1892 AD)", type: "Royal palace & gardens" },
   },
 
-  // ---------- القاهرة ----------
+  // ---------- Cairo ----------
   khan: {
     gallery: [BASE + "assets/landmarks/cairo-khan.jpg", BASE + "assets/landmarks/cairo-khan-2.jpg", BASE + "assets/landmarks/cairo-khan-3.jpg", BASE + "assets/landmarks/cairo-khan-4.jpg"],
     longDesc: [
@@ -1471,7 +1471,7 @@ export const landmarkDetails = {
     factsEn: { location: "Gezira Island, Cairo", era: "Opened in 1961", type: "Panoramic observation tower" },
   },
 
-  // ---------- الجيزة ----------
+  // ---------- Giza ----------
   pyramids: {
     gallery: [BASE + "assets/landmarks/giza-pyramids.jpg", BASE + "assets/landmarks/giza-pyramids-2.jpg", BASE + "assets/landmarks/giza-pyramids-3.jpg", BASE + "assets/landmarks/giza-pyramids-4.jpg"],
     longDesc: [
@@ -1525,7 +1525,7 @@ export const landmarkDetails = {
     factsEn: { location: "Saqqara, south of Giza", era: "Third Dynasty (c. 2650 BC)", type: "Oldest stone pyramid in history" },
   },
 
-  // ---------- الأقصر ----------
+  // ---------- Luxor ----------
   karnak: {
     gallery: [BASE + "assets/landmarks/luxor-karnak.jpg", BASE + "assets/landmarks/luxor-karnak-2.jpg", BASE + "assets/landmarks/luxor-karnak-3.jpg", BASE + "assets/landmarks/luxor-karnak-4.jpg"],
     longDesc: [
@@ -1631,7 +1631,7 @@ export const landmarkDetails = {
     factsEn: { location: "In the Nile, Aswan", era: "Since the First Dynasty (c. 3000 BC)", type: "Green archaeological island" },
   },
 
-  // ---------- جنوب سيناء ----------
+  // ---------- South Sinai ----------
   moses: {
     gallery: [BASE + "assets/landmarks/sinai-moses.jpg", BASE + "assets/landmarks/sinai-moses-2.jpg", BASE + "assets/landmarks/sinai-moses-3.jpg", BASE + "assets/landmarks/sinai-moses-4.jpg"],
     longDesc: [
@@ -1685,7 +1685,7 @@ export const landmarkDetails = {
     factsEn: { location: "Southern tip of Sinai, south of Sharm El Sheikh", era: "Declared a reserve in 1983", type: "Marine & land nature reserve" },
   },
 
-  // ---------- مطروح ----------
+  // ---------- Matrouh ----------
   ageeba: {
     gallery: [BASE + "assets/landmarks/matrouh-ageeba.jpg", BASE + "assets/landmarks/matrouh-ageeba-2.jpg", BASE + "assets/landmarks/matrouh-ageeba-3.jpg"],
     longDesc: [
@@ -1739,7 +1739,7 @@ export const landmarkDetails = {
     factsEn: { location: "Heart of Siwa Oasis, Matrouh", era: "13th century AD", type: "Fortified mud-and-salt town" },
   },
 
-  // ---------- الفيوم ----------
+  // ---------- Fayoum ----------
   wadihitan: {
     gallery: [BASE + "assets/landmarks/fayoum-wadi-hitan.jpg", BASE + "assets/landmarks/fayoum-wadi-hitan-2.jpg", BASE + "assets/landmarks/fayoum-wadi-hitan-3.jpg", BASE + "assets/landmarks/fayoum-wadi-hitan-4.jpg"],
     longDesc: [
@@ -1793,7 +1793,7 @@ export const landmarkDetails = {
     factsEn: { location: "Southern shore of Lake Qarun, Fayoum", era: "Pottery school since the 1970s", type: "Pottery & rural arts village" },
   },
 
-  // ---------- المنيا ----------
+  // ---------- Minya ----------
   amarna: {
     gallery: [BASE + "assets/landmarks/minya-amarna.jpg"],
     longDesc: [
@@ -1847,7 +1847,7 @@ export const landmarkDetails = {
     factsEn: { location: "Ashmunein, Mallawi, Minya", era: "Old Kingdom to Roman era", type: "Ancient city & temples" },
   },
 
-  // ---------- قنا ----------
+  // ---------- Qena ----------
   dendera: {
     gallery: [BASE + "assets/landmarks/qena-dendera.jpg"],
     longDesc: [

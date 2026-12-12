@@ -1,7 +1,7 @@
-// قواميس الترجمة — العربية / English
+// Translation dictionaries — Arabic / English
 export const translations = {
   ar: {
-    // عام
+    // General
     siteName: "من كل محافظة حكاية",
     siteNameA: "من كل محافظة",
     siteNameB: "حكاية",
@@ -66,7 +66,7 @@ export const translations = {
     visitTicket: "التذاكر والدخول",
     visitTransport: "توصلها إزاي",
     visitNearby: "معالم قريبة",
-    mapHintBar: "دوس على أي محافظة في الخريطة والجمل هيوصلك — أو اختار من القائمة",
+    mapHintBar: "دوس على أي محافظة في الخريطة عشان تشوف تفاصيلها — أو اختار من القائمة",
     mapSelected: "المحافظة المختارة",
     mapLegend: "المحافظات",
     navAbout: "من نحن",
@@ -91,7 +91,7 @@ export const translations = {
     remove: "حذف",
     all: "الكل",
 
-    // الرئيسية
+    // Home
     heroEyebrow: "رحلة عبر محافظات مصر",
     heroTitle: "من كل محافظة… حكاية",
     heroSub:
@@ -110,7 +110,7 @@ export const translations = {
     featuredTitle: "منتجات مميزة",
     featuredSub: "أعلى المنتجات تقييماً من حرفيي المحافظات.",
 
-    // المتجر
+    // Shop
     shopEyebrow: "المتجر العام",
     shopTitle: "كل المنتجات",
     shopSub: "منتجات أصلية من جميع المحافظات في مكان واحد.",
@@ -134,7 +134,7 @@ export const translations = {
     noResults: "لا توجد منتجات مطابقة",
     noResultsSub: "جرّب تغيير كلمة البحث أو الفلاتر.",
 
-    // الخريطة
+    // Map
     mapEyebrow: "خريطة تفاعلية",
     mapTitle: "خريطة المحافظات",
     mapSub: "مرّر فوق أي محافظة لترى نبذة عنها، واضغط عليها لفتح صفحتها ومنتجاتها.",
@@ -173,7 +173,7 @@ export const translations = {
     terrain: "تضاريس",
     scale: "المقياس 1:500k",
     offlineAvailable: "الخريطة متاحة دون اتصال",
-    // الشريط الجانبي لصفحة الخريطة
+    // Map page sidebar
     panelTapHint: "اضغط على أي محافظة في الخريطة لاكتشاف حرفها ومنتجاتها ومعالمها.",
     panelAllGovs: "كل المحافظات",
     panelQuickInfo: "معلومات سريعة",
@@ -183,7 +183,7 @@ export const translations = {
     exploreAll: "استكشف الكل",
     closePanel: "إغلاق",
     govsCount: (n) => `${n} محافظات`,
-    // عمود تفاصيل المحافظة (صفحة الخريطة)
+    // Governorate details column (map page)
     craftsTitle: "أشهر الحرف والصناعات التراثية",
     topProductsTitle: "أهم المنتجات المحلية",
     exploreGovernorate: "استكشف المحافظة",
@@ -191,7 +191,7 @@ export const translations = {
     aswanWord: "أسوان",
     matrouhWord: "مطروح",
 
-    // صفحة المحافظة
+    // Governorate page
     govNotFound: "المحافظة غير موجودة",
     govNotFoundSub: "لم نتمكن من العثور على هذه المحافظة.",
     governorateWord: "محافظة",
@@ -211,7 +211,7 @@ export const translations = {
     storyEyebrow: "الحكاية",
     visitSpot: "زور المكان",
 
-    // صفحة المعلم
+    // Landmark page
     landmarkNotFound: "المعلم غير موجود",
     landmarkNotFoundSub: "لم نتمكن من العثور على هذا المعلم.",
     backToGov: (name) => `العودة إلى ${name}`,
@@ -228,13 +228,13 @@ export const translations = {
     exploreLandmark: "اكتشف المعلم",
     photoSources: "مصادر الصور: ويكيميديا كومنز (رخص حرة) — التفاصيل في ملف attribution.json",
 
-    // المنتج
+    // Product
     productNotFound: "المنتج غير موجود",
     productNotFoundSub: "لم نتمكن من العثور على هذا المنتج.",
     specsTitle: "المواصفات",
     productFromGov: (name) => `هذا المنتج من محافظة ${name} — اكتشف معالمها ومنتجاتها الأخرى.`,
 
-    // السلة والدفع
+    // Cart and checkout
     cartEmpty: "سلة التسوق فارغة",
     cartEmptySub: "لم تقم بإضافة أي منتجات بعد.",
     cartEyebrow: "سلة التسوق",
@@ -259,14 +259,14 @@ export const translations = {
     errPhone: "أدخل رقم هاتف مصري صحيح (11 رقماً يبدأ بـ 01)",
     errAddress: "من فضلك أدخل عنوان التوصيل",
 
-    // تأكيد الطلب
+    // Order confirmation
     noRecentOrder: "لا يوجد طلب حديث",
     noRecentOrderSub: "يبدو أنك وصلت لهذه الصفحة مباشرة دون إتمام طلب.",
     orderSuccess: "تم الطلب بنجاح",
     orderThanks: (name, phone) => `شكراً ${name}، استلمنا طلبك وسنتواصل معك على رقم ${phone} للتأكيد.`,
     orderNumber: "رقم الطلب",
 
-    // تسجيل الدخول / إنشاء حساب
+    // Login / sign up
     welcomeBack: "أهلاً بعودتك",
     loginTitle: "تسجيل الدخول",
     loginSuccess: "تم تسجيل الدخول بنجاح، جارٍ تحويلك للمتجر…",
@@ -289,7 +289,7 @@ export const translations = {
     errNameShort: "أدخل الاسم بالكامل (3 أحرف على الأقل)",
     errPasswordMismatch: "كلمتا المرور غير متطابقتين",
 
-    // من نحن
+    // About us
     aboutEyebrow: "من نحن",
     aboutTitle: "فكرة المشروع",
     aboutP1:
@@ -306,7 +306,7 @@ export const translations = {
       { name: "فريق العمليات", role: "الشحن وخدمة العملاء", desc: "التعامل مع الحرفيين وضمان وصول الطلبات بأمان." },
     ],
 
-    // اتصل بنا
+    // Contact us
     contactEyebrow: "اتصل بنا",
     contactTitle: "يسعدنا سماعك",
     contactSub: "عندك سؤال عن منتج أو طلب؟ ابعتلنا رسالة وهنرد عليك في أقرب وقت.",
@@ -328,7 +328,7 @@ export const translations = {
     errYourName: "من فضلك أدخل اسمك",
     errMessage: "من فضلك اكتب رسالتك",
 
-    // الأسئلة الشائعة
+    // FAQ
     faqEyebrow: "الأسئلة الشائعة",
     faqTitle: "كل ما تريد معرفته",
     faqSub: "إجابات عن الشحن والدفع والإرجاع وأكثر.",
@@ -343,7 +343,7 @@ export const translations = {
       { q: "هل تشحنون خارج مصر؟", a: "حالياً نشحن داخل مصر فقط، ونعمل على إتاحة الشحن الدولي قريباً لتصل حرف مصر إلى العالم كله." },
     ],
 
-    // اسمك بالهيروغليفي
+    // Your name in hieroglyphs
     hieroEyebrow: "تجربة تفاعلية",
     hieroTitle: "اسمك بالهيروغليفي",
     hieroSub:
@@ -364,7 +364,7 @@ export const translations = {
     notFoundTitle: "يبدو أنك تهت في الصحراء",
     notFoundSub: "الصفحة التي تبحث عنها غير موجودة أو تم نقلها. لا تقلق، الرحلة لم تنتهِ بعد.",
 
-    // الفوتر
+    // Footer
     footerAbout:
       "موقع تجارة إلكترونية يعرّف بمحافظات مصر ويبيع منتجاتها المشهورة، من حرف النحاس في القاهرة إلى تطريز سيناء وتمر سيوة.",
     footerBrowse: "تصفح",
@@ -440,7 +440,7 @@ export const translations = {
     visitTicket: "Tickets & entry",
     visitTransport: "How to get there",
     visitNearby: "Nearby landmarks",
-    mapHintBar: "Tap any governorate on the map and the camel will take you — or pick from the list",
+    mapHintBar: "Tap any governorate on the map to see its details — or pick from the list",
     mapSelected: "Selected governorate",
     mapLegend: "Governorates",
     navAbout: "About Us",

@@ -1,5 +1,5 @@
-// الحرفيون — الناس اللي ورا المنتجات (اتنين من كل محافظة)
-// الصور من صور الحرف نفسها، والمنتجات مربوطة بمنتجات المحافظة الحقيقية
+// Artisans — the people behind the products (two per governorate)
+// Images reuse the craft photos; products link to the governorate's real products
 
 const BASE = import.meta.env.BASE_URL;
 
