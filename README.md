@@ -1,16 +1,98 @@
-# React + Vite
+# A Story from Every Governorate
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A bilingual (Arabic / English) website showcasing Egypt's governorates,
+landmarks, heritage crafts, local products, and artisans, styled with a
+colorful Nubian palette (white, sky blue, yellow, pink, and green).
 
-Currently, two official plugins are available:
+Built with **React + Tailwind CSS**, organized into small, readable files.
+Each file starts with a short comment describing its purpose.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Getting started
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Note: `index.src.html` is the development entry point. Before running or
+building, copy it over `index.html`:
 
-## Expanding the Oxlint configuration
+```bash
+cp index.src.html index.html
+npm run build
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The build output is generated in `dist/` and then copied to the repository
+root for deployment via GitHub Pages.
+
+## Project structure
+
+```
+src/
+  main.jsx            React entry point
+  App.jsx             App shell: providers, header/footer, and routes
+  index.css           Theme colors, fonts, and shared utility classes
+
+  data.js             Governorates, landmarks, products, experiences, crafts
+  data-artisans.js    Artisan profiles
+  data-stories.js     Governorate stories
+  i18n.js             UI translations (Arabic / English)
+
+  context/            Shared application state
+    LanguageContext   Current language plus t() and pick() helpers
+    CartContext       Shopping cart (persisted in localStorage)
+    FavoritesContext  Favorites (persisted in localStorage)
+
+  components/         Reusable UI components
+    Header            Top navigation (links, search, cart, language)
+    Footer            Site footer
+    ProductCard       Single product card
+    FavoriteButton    Favorite toggle button
+    GlobalSearch      Site-wide search
+    ShareButtons      Share actions
+    GuideAssistant    Floating guide (page help, tour, Q&A)
+    HieroglyphTool    Name-to-hieroglyphs converter
+    Reveal / TiltCard / Counter / WordReveal
+                      Lightweight presentation wrappers
+
+  pages/              One file per page
+    Home              Landing page
+    Map               Flat top-down map of Egypt
+    Governorate       Governorate details
+    Landmark          Landmark details
+    Shop / Product    Store and product details
+    Cart              Shopping cart
+    Crafts            Heritage crafts
+    Experiences       Tourism experiences
+    Artisans / Artisan Artisan list and profile
+    Stories / Story   Story list and article
+    Hieroglyph        "Your name in hieroglyphs"
+    Favorites         Saved items
+    About / Contact / Faq / Login / Signup / NotFound
+
+  lib/                Helpers and supporting data
+    guideData.js      Guide responses and tour steps
+    hieroglyphs.js    Hieroglyph sign mapping
+    visitGuide.js     Landmark visit information
+```
+
+## Making changes
+
+- **Colors:** edit the `@theme` section in `src/index.css`.
+- **Governorates or products:** edit `src/data.js`; duplicate an existing
+  entry and update its fields.
+- **UI text:** edit `src/i18n.js` (Arabic and English).
+- **A page:** open its file in `src/pages/`; each section is labeled with a
+  comment.
+- **Map pins:** defined in the `PINS` array at the top of
+  `src/pages/Map.jsx`, positioned with percentage coordinates (x, y) over
+  the map image.
+
+## Dependencies
+
+- `react` and `react-dom` — UI rendering
+- `react-router-dom` — client-side routing
+- `tailwindcss` — styling
+
+No animation or 3D libraries are used; simple motion effects (hover states,
+marquee) are implemented with CSS and Tailwind only.
