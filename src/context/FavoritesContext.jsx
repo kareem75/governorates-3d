@@ -1,9 +1,12 @@
+/*
+  FavoritesContext.jsx — shared favorites across pages, persisted in the browser.
+*/
 import { createContext, useContext, useEffect, useState } from "react";
 
 const FavoritesContext = createContext(null);
 const STORAGE_KEY = "hekaya-favorites";
 
-// المفضلة: منتجات ومعالم محفوظة في localStorage
+// Favorites: products and landmarks stored in localStorage
 export function FavoritesProvider({ children }) {
   const [favorites, setFavorites] = useState(() => {
     try {

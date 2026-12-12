@@ -1,3 +1,6 @@
+/*
+  LanguageContext.jsx — current language (Arabic/English) and the t and pick translation helpers.
+*/
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { translations } from "../i18n.js";
 
@@ -29,7 +32,7 @@ export function LanguageProvider({ children }) {
       const val = dict[key] ?? translations.ar[key] ?? key;
       return typeof val === "function" ? val(...args) : val;
     };
-    // اختيار الحقل المناسب من بيانات ثنائية اللغة: pick(gov, "name")
+    // Pick the right field from bilingual data: pick(gov, "name")
     const pick = (obj, field) => {
       if (!obj) return "";
       if (lang === "en") return obj[`${field}En`] ?? obj[field] ?? "";

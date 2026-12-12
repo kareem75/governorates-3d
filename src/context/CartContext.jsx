@@ -1,3 +1,6 @@
+/*
+  CartContext.jsx — shared shopping cart across pages, persisted in the browser.
+*/
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 
 const CartContext = createContext(null);
@@ -17,8 +20,8 @@ export function CartProvider({ children }) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
   }, [items]);
 
-  // note اختياري: ملحوظة مخصصة للمنتج (مثل الاسم المطلوب على البردية الهيروغليفية)
-  // المنتجات ذات نفس الـ id لكن بملحوظات مختلفة تُعامل كأسطر منفصلة في السلة
+  // Optional note: custom note for the product (e.g. the name requested on the hieroglyph papyrus)
+  // Same-id products with different notes are treated as separate cart lines
   const sameLine = (i, id, note) => i.id === id && (i.note ?? undefined) === (note ?? undefined);
 
   const addItem = (product, qty = 1, note = undefined) => {
